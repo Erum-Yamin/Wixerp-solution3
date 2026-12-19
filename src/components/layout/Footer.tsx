@@ -1,11 +1,22 @@
 
 import { Link } from 'react-router-dom';
-import { BriefcaseBusiness, ThumbsUp, Camera } from 'lucide-react';
 import logo from '../../assets/logo.jpg';
+import linkedinIcon from '../../assets/Linkind.png';
+import whatsappIcon from '../../assets/whatsappicon.jpg';
+import instagramIcon from '../../assets/instagram.jpg';
+import facebookIcon from '../../assets/facebook.jpg';
+
 export default function Footer() {
+  const socialIcons = [
+    { name: 'LinkedIn', image: linkedinIcon },
+    { name: 'WhatsApp', image: whatsappIcon },
+    { name: 'Instagram', image: instagramIcon },
+    { name: 'Facebook', image: facebookIcon },
+  ];
+
   return (
-    <footer className="bg-[#f8fafc] border-t border-line pt-16 pb-8">
-      <div className="max-w-7xl mx-auto px-4 md:px-8">
+    <footer className="bg-[#f8fafc] border-t border-line px-4 pt-16 pb-8">
+      <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
           
           {/* Brand Col */}
@@ -14,33 +25,45 @@ export default function Footer() {
               <img src={logo} alt="Wixerp Logo" className="h-12 w-auto object-contain" />
             </Link>
             <p className="text-sm text-slate-text leading-relaxed mb-6">
-              Web, Shopify and app development for businesses worldwide. Building since 2010.
+              We build and support websites, Shopify stores, mobile apps, and business software—helping teams simplify daily work, reach more customers, and grow with confidence.
             </p>
-            <div className="text-sm text-slate-text space-y-1 mb-6">
-              <p>US +1 (346) 771-4288</p>
-              <p>Pakistan +92 21 3838 1018</p>
-              <p className="font-semibold text-ink mt-2">info@wixerp.com</p>
+            <div className="text-sm text-slate-text space-y-1">
+              <p><a href="tel:+923160217033" className="hover:text-brand">+923160217033</a></p>
             </div>
-            <div className="flex gap-3">
-              {[BriefcaseBusiness, ThumbsUp, Camera].map((Icon, i) => (
-                <a key={i} href="#" className="w-8 h-8 rounded-full bg-white border border-line flex items-center justify-center text-slate-text hover:text-brand hover:border-brand transition-colors">
-                  <Icon size={14} />
-                </a>
+            <div className="flex items-center gap-3 my-4" role="group" aria-label="Social media">
+              {socialIcons.map((icon) => (
+                <img
+                  key={icon.name}
+                  src={icon.image}
+                  alt={icon.name}
+                  className="w-8 h-8 object-contain transition-transform hover:scale-110"
+                />
               ))}
             </div>
+            <p className="text-sm font-semibold text-ink mb-6">info@wixerp.com</p>
           </div>
 
           {/* Links Col 1 */}
           <div>
             <h4 className="font-bold text-ink mb-4 text-sm">Services</h4>
             <ul className="space-y-2 text-sm text-slate-text">
-              {['Custom Website Design', 'Ecommerce Development', 'Web App Development', 'Mobile App Development', 'UI/UX & Branding', 'ERP Solutions', 'Cloud Services', 'Website Optimization', 'Digital Marketing', 'Voice Services', 'Staff Augmentation'].map((link, i) => (
-                <li key={i}><Link to="#" className="hover:text-brand">{link}</Link></li>
+              {[
+                { label: 'Custom Website Design', to: '/custom-website-design' },
+                { label: 'Ecommerce Development', to: '/ecommerce-development' },
+                { label: 'Shopify.app', to: '/shopify' },
+                { label: 'Web App Development', to: '/web-app-development' },
+                { label: 'Mobile App Development', to: '/mobile-app-development' },
+                { label: 'UI/UX & Branding', to: '/custom-website-design' },
+                { label: 'ERP Solutions', to: '/erp-solutions' },
+                { label: 'Website Optimization', to: '/services' },
+                { label: 'Digital Marketing', to: '/contact-us' },
+              ].map((link) => (
+                <li key={link.label}><Link to={link.to} className="hover:text-brand">{link.label}</Link></li>
               ))}
             </ul>
           </div>
 
-          {/* Links Col 2 */}
+          {/* Links Col 2
           <div>
             <h4 className="font-bold text-ink mb-4 text-sm">Shopify</h4>
             <ul className="space-y-2 text-sm text-slate-text">
@@ -48,14 +71,21 @@ export default function Footer() {
                 <li key={i}><Link to="#" className="hover:text-brand">{link}</Link></li>
               ))}
             </ul>
-          </div>
+          </div> */}
 
           {/* Links Col 3 */}
           <div>
             <h4 className="font-bold text-ink mb-4 text-sm">Company</h4>
             <ul className="space-y-2 text-sm text-slate-text">
-              {['About us', 'Company profile', 'Certifications', 'Events', 'Life at Wixerp', 'Careers', 'Case studies', 'Blog', 'Locations', 'Contact', 'Privacy notice'].map((link, i) => (
-                <li key={i}><Link to="#" className="hover:text-brand">{link}</Link></li>
+              {[
+                { label: 'About us', to: '/about-us' },
+                { label: 'Company profile', to: '/company-profile' },
+                { label: 'Careers', to: '/careers' },
+                { label: 'Blog', to: '/blogs' },
+                { label: 'Contact', to: '/contact-us' },
+                { label: 'Privacy policy', to: '/privacy-policy' },
+              ].map((link) => (
+                <li key={link.label}><Link to={link.to} className="hover:text-brand">{link.label}</Link></li>
               ))}
             </ul>
           </div>
@@ -66,12 +96,10 @@ export default function Footer() {
         <div className="border-t border-line pt-6 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-text">
           <p>© 2026 Wixerp. All rights reserved.</p>
           <div className="flex flex-wrap justify-center gap-x-4 gap-y-2 md:justify-end">
-            <Link to="#" className="hover:text-brand">Privacy notice</Link>
+            <Link to="/privacy-policy" className="hover:text-brand">Privacy policy</Link>
             <Link to="#" className="hover:text-brand">Cookies</Link>
-            <Link to="#" className="hover:text-brand">Accessibility</Link>
-            <Link to="#" className="hover:text-brand">Legal notice</Link>
-            <Link to="#" className="hover:text-brand">Partner</Link>
-            <Link to="#" className="hover:text-brand">Free website report</Link>
+            <Link to="/terms-and-conditions" className="hover:text-brand">Terms &amp; Conditions</Link>
+            
           </div>
         </div>
       </div>

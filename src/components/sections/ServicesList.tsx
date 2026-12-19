@@ -1,7 +1,7 @@
-import { ShoppingCart, Monitor, Layers, Smartphone, PenTool, Box, Settings, ArrowRight, Wrench, Cloud, Megaphone, Phone, Users } from 'lucide-react';
+import { ShoppingCart, Monitor, Layers, Smartphone, PenTool, Box, Settings, ArrowRight, Wrench, Cloud, Megaphone } from 'lucide-react';
 
 const buildServices = [
-  { title: "Shopify Development", desc: "We build new stores, redesign existing ones, handle migrations, and provide ongoing support as a Shopify Select Partner.", icon: ShoppingCart },
+  { title: "Shopify Development", desc: "We build new stores, redesign existing ones, handle migrations, and provide ongoing support from our Shopify team.", icon: ShoppingCart },
   { title: "Custom Website Design", desc: "Fast, SEO-ready websites that are designed around your customers — not just how they look, but how they work.", icon: Monitor },
   { title: "Ecommerce Development", desc: "Whether it's Shopify, WooCommerce, or a custom platform, we build online stores that are ready to sell and scale.", icon: Layers },
   { title: "Web App Development", desc: "SaaS products, customer portals, and dashboards that are built to handle real business growth.", icon: Smartphone },
@@ -24,16 +24,14 @@ const growServices = [
   { title: "Cloud Services", desc: "Hosting, migration, and DevOps on secure cloud infrastructure.", icon: Cloud },
   { title: "Website Optimization", desc: "Speed, Core Web Vitals, and technical SEO fixes that make a real difference.", icon: Monitor },
   { title: "Digital Marketing", desc: "SEO, Google Ads, and Meta Ads that bring measurable leads — not just clicks.", icon: Megaphone },
-  { title: "Voice Services", desc: "IVR, robo calls, voice OTP, call center, and business phone systems.", icon: Phone },
-  { title: "Staff Augmentation", desc: "Add sales, support, design, marketing, and tech people to your team — full time.", icon: Users },
 ];
 
 export default function ServicesList() {
   return (
     <div className="bg-white">
       {/* 1. BUILD SECTION */}
-      <div className="max-w-7xl mx-auto px-4 md:px-8 py-16 md:py-24">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+      <div className="max-w-7xl mx-auto px-4 md:px-8 py-10 md:py-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
           <div className="lg:col-span-4">
             <h2 className="text-[22px] font-bold text-ink mb-3">Build</h2>
             <p className="text-[15px] text-slate-text leading-[1.6]">
@@ -59,8 +57,8 @@ export default function ServicesList() {
       <hr className="border-line max-w-7xl mx-auto" />
 
       {/* 2. SHOPIFY SECTION */}
-      <div className="max-w-7xl mx-auto px-4 md:px-8 py-16 md:py-24">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+      <div className="max-w-7xl mx-auto px-4 md:px-8 py-10 md:py-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
           <div className="lg:col-span-4">
             <h2 className="text-[22px] font-bold text-ink mb-3">Shopify</h2>
             <p className="text-[15px] text-slate-text leading-[1.6]">
@@ -86,8 +84,8 @@ export default function ServicesList() {
       <hr className="border-line max-w-7xl mx-auto" />
 
       {/* 3. RUN AND GROW SECTION */}
-      <div className="max-w-7xl mx-auto px-4 md:px-8 py-16 md:py-24">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+      <div className="max-w-7xl mx-auto px-4 md:px-8 py-10 md:py-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
           <div className="lg:col-span-4">
             <h2 className="text-[22px] font-bold text-ink mb-3">Run and grow</h2>
             <p className="text-[15px] text-slate-text leading-[1.6]">

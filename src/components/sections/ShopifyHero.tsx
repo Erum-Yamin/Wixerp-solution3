@@ -1,5 +1,11 @@
 import { ArrowRight, Star, CheckCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import whatsappIcon from '../../assets/whatsappicon.jpg';
+import instagramIcon from '../../assets/instagram.jpg';
+import trackingIcon from '../../assets/Tracking.jpg';
+import kycIcon from '../../assets/KYCicon.png';
+import smsIcon from '../../assets/Smsicon.jpg';
+import parcelIcon from '../../assets/Percelicon.jpg';
 
 export default function ShopifyHero() {
   return (
@@ -21,7 +27,6 @@ export default function ShopifyHero() {
               <div className="w-6 h-6 bg-ink rounded flex items-center justify-center text-white font-bold text-xs">S</div>
               <div className="flex flex-col leading-tight">
                 <span className="text-[10px] font-bold text-ink uppercase tracking-wider">Shopify</span>
-                <span className="text-[9px] text-slate-text uppercase">Select Partner</span>
               </div>
             </div>
 
@@ -35,12 +40,12 @@ export default function ShopifyHero() {
             </p>
 
             <div className="flex flex-wrap gap-3 mb-8">
-              <Link to="#" className="bg-brand text-white px-5 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2 hover:bg-brand-hover transition-colors">
+              <Link to="/contact-us" className="bg-brand text-white px-5 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2 hover:bg-brand-hover transition-colors">
                 Get a free Shopify consultation <ArrowRight size={16} />
               </Link>
-              <Link to="#" className="bg-white border border-line text-ink px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-mist transition-colors">
+              <a href="#shopify-services" className="bg-white border border-line text-ink px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-mist transition-colors">
                 See what we do
-              </Link>
+              </a>
             </div>
 
             {/* Stats */}
@@ -77,18 +82,20 @@ export default function ShopifyHero() {
 
                 <div className="grid grid-cols-4 gap-3 mb-6">
                   {[
-                    { name: 'WhatsApp', bg: 'bg-green-500', icon: '💬' },
-                    { name: 'Robo Call', bg: 'bg-blue-500', icon: '📞' },
+                    { name: 'WhatsApp', image: whatsappIcon },
+                    { name: 'Instagram', image: instagramIcon },
                     { name: 'Textify', bg: 'bg-orange-500', icon: '📝' },
-                    { name: 'Tracking', bg: 'bg-teal-500', icon: '📍' },
-                    { name: 'KYC', bg: 'bg-red-500', icon: '🆔' },
-                    { name: 'SMS', bg: 'bg-blue-600', icon: '✉️' },
-                    { name: 'Parcel', bg: 'bg-indigo-500', icon: '📦' },
+                    { name: 'Tracking', image: trackingIcon },
+                    { name: 'KYC', image: kycIcon },
+                    { name: 'SMS', image: smsIcon },
+                    { name: 'Parcel', image: parcelIcon },
                     { name: 'Cloud Call', bg: 'bg-blue-700', icon: '☁️' },
                   ].map((app, i) => (
-                    <div key={i} className="flex flex-col items-center gap-2">
-                      <div className={`w-12 h-12 rounded-2xl ${app.bg} flex items-center justify-center text-xl shadow-sm`}>
-                        {app.icon}
+                    <div key={i} className="group flex flex-col items-center gap-2">
+                      <div className={`w-12 h-12 rounded-2xl ${'image' in app ? 'bg-white border border-line p-1' : `${app.bg} flex items-center justify-center text-xl`} shadow-sm transition-all duration-200 group-hover:-translate-y-1 group-hover:shadow-md`}>
+                        {'image' in app
+                          ? <img src={app.image} alt={`${app.name} app`} className="w-full h-full object-contain transition-transform duration-200 group-hover:scale-110" />
+                          : app.icon}
                       </div>
                       <span className="text-[10px] text-center text-slate-text font-medium truncate w-full">{app.name}</span>
                     </div>

@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import MobileAppHero from '../components/sections/MobileAppHero';
-import { ArrowRight, ExternalLink, Plus, X, Monitor, ShoppingCart, Layers, FileText, Code, GraduationCap, Settings } from 'lucide-react';
+import { ArrowRight, Plus, X, Monitor, ShoppingCart, Layers, FileText, Code, GraduationCap, Settings } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useState } from 'react';
 
@@ -28,19 +28,7 @@ const steps = [
   { num: "04", title: "Release and refine", desc: "We test and publish your app, show your team how to use it, and continue improving it." },
 ];
 
-const tools = ["Flutter", "React Native", "Swift", "Kotlin", "Firebase", "Laravel", "Node.js"];
-
-const works = [
-  { name: "EarthlySoul Elements", desc: "Custom Shopify product experience", logo: "🌍" },
-  { name: "ZENVY", desc: "WhatsApp order confirmation", logo: "Z" },
-  { name: "Snaaplet", desc: "Cash-on-delivery confirmation with Textify", logo: "S" },
-  { name: "RONIN", desc: "Automated cash-on-delivery orders", logo: "R" },
-  { name: "K-Linen", desc: "Automated calls and WhatsApp", logo: "K" },
-  { name: "LAAM", desc: "Shopify app and order updates", logo: "L" },
-  { name: "ALDO", desc: "Systems integration", logo: "A" },
-  { name: "Shomi", desc: "Custom apps & integrations", logo: "S" },
-  { name: "Zubaidas", desc: "Ecommerce store", logo: "Z" },
-];
+const tools = ["Flutter", "React Native", "Firebase", "Laravel", "Node.js"];
 
 const faqs = [
   { q: "Should I choose native or cross-platform development?", a: "For many business apps, Flutter or React Native is a practical way to support both platforms. We can use native development when a feature calls for it." },
@@ -114,30 +102,6 @@ export default function MobileAppDevelopment() {
             <div className="flex flex-wrap gap-2">
               {tools.map((tool, i) => (<span key={i} className="bg-white border border-line px-4 py-1.5 rounded-full text-[12px] font-medium text-ink shadow-sm">{tool}</span>))}
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. RECENT WORK */}
-      <section className="py-16 md:py-24 bg-white border-t border-line">
-        <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
-            <div>
-              <div className="flex items-center gap-3 mb-4"><div className="w-8 h-[2px] bg-blue-brand"></div><span className="text-[12px] font-bold tracking-widest text-slate-text uppercase">A few examples</span></div>
-              <h2 className="text-3xl md:text-4xl font-semibold text-ink">Work we’re proud <span className="text-blue-brand">to share</span></h2>
-            </div>
-            <Link to="#" className="bg-white border border-line px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-mist transition-colors flex items-center gap-2 w-fit">See more projects <ArrowRight size={16} /></Link>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-            {works.map((item, i) => (
-              <div key={i} className="border border-line rounded-2xl p-5 hover:shadow-md transition-shadow bg-white cursor-pointer group">
-                <div className="flex items-center gap-4 mb-3">
-                  <div className="w-10 h-10 rounded-full bg-mist flex items-center justify-center font-bold text-slate-text shrink-0 border border-line">{item.logo}</div>
-                  <h4 className="text-[14px] font-bold text-ink">{item.name}</h4>
-                </div>
-                <div className="flex justify-between items-end"><p className="text-[12px] text-slate-text leading-snug">{item.desc}</p><ExternalLink size={14} className="text-blue-brand opacity-0 group-hover:opacity-100 transition-opacity shrink-0" /></div>
-              </div>
-            ))}
           </div>
         </div>
       </section>

@@ -14,6 +14,8 @@ import ContactUs from './pages/ContactUs';
 import Blogs from './pages/Blogs'; 
 import Portfolio from './pages/Portfolio'; 
 import Careers from './pages/Careers';
+import PrivacyPolicy from './pages/PrivacyPolicy';
+import TermsAndConditions from './pages/TermsAndConditions';
 
 function App() {
   return (
@@ -34,6 +36,8 @@ function App() {
         <Route path="/blogs" element={<Blogs />} />
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/careers" element={<Careers />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+        <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
       </Route>
     </Routes>
   );

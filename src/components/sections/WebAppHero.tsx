@@ -26,7 +26,7 @@ export default function WebAppHero() {
               <Link to="#consultation-form" className="bg-blue-brand text-white px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-blue-hover transition-colors">
                 Talk through your project <ArrowRight size={16} />
               </Link>
-              <Link to="#" className="bg-white border border-line text-ink px-6 py-3 rounded-full font-semibold hover:bg-mist transition-colors">
+              <Link to="/portfolio" className="bg-white border border-line text-ink px-6 py-3 rounded-full font-semibold hover:bg-mist transition-colors">
                 Explore our projects
               </Link>
             </div>
@@ -66,8 +66,8 @@ export default function WebAppHero() {
             <h2 className="text-3xl md:text-4xl font-bold text-ink leading-tight mb-4">Let’s plan the right web app for your business</h2>
             <p className="text-slate-text leading-relaxed mb-8">Share what you have in mind. We’ll follow up to learn more, outline a possible timeline, and prepare a no-cost estimate.</p>
             <div className="space-y-3 text-sm text-slate-text">
-              <p className="flex items-center gap-2"><Mail size={16} className="text-blue-brand"/> info@h3techs.com</p>
-              <p className="flex items-center gap-2"><Phone size={16} className="text-blue-brand"/> +1 (346) 771-4288 (US)</p>
+              <a href="mailto:info@wixerp.com" className="flex items-center gap-2 hover:text-blue-brand"><Mail size={16} className="text-blue-brand"/> info@wixerp.com</a>
+              <a href="tel:+923160217033" className="flex items-center gap-2 hover:text-blue-brand"><Phone size={16} className="text-blue-brand"/> +92 316 021 7033</a>
             </div>
           </div>
           <CaptchaForm
@@ -80,16 +80,16 @@ export default function WebAppHero() {
             )}
           >
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div><label className="text-[12px] font-semibold text-ink block mb-1">Full name</label><input type="text" placeholder="Jane Smith" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
-              <div><label className="text-[12px] font-semibold text-ink block mb-1">Work email</label><input type="email" placeholder="jane@company.com" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
+              <div><label className="text-[12px] font-semibold text-ink block mb-1">Full name</label><input type="text" placeholder="Jane Smith" required minLength={2} maxLength={100} className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
+              <div><label className="text-[12px] font-semibold text-ink block mb-1">Work email</label><input type="email" placeholder="jane@company.com" required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div><label className="text-[12px] font-semibold text-ink block mb-1">Phone or WhatsApp</label><input type="text" placeholder="+1 555 123 4567" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
-              <div><label className="text-[12px] font-semibold text-ink block mb-1">Country</label><select className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text"><option>Select your country</option><option>United States</option><option>Pakistan</option></select></div>
+              <div><label className="text-[12px] font-semibold text-ink block mb-1">Phone or WhatsApp</label><input type="tel" placeholder="+1 555 123 4567" pattern="(?=.*[0-9])[+0-9() .-]{7,24}" title="Enter a valid phone number." required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
+              <div><label className="text-[12px] font-semibold text-ink block mb-1">Country</label><select required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text"><option value="">Select your country</option><option>United States</option><option>Pakistan</option></select></div>
             </div>
             <div className="flex items-center gap-2 bg-blue-light px-4 py-3 rounded-lg border border-blue-brand/20"><CheckCircle size={16} className="text-blue-brand shrink-0" /><span className="text-[13px] font-medium text-ink">Service selected: Web App Development</span></div>
             <div><label className="text-[12px] font-semibold text-ink block mb-1">Budget (optional)</label><select className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text"><option>Select a budget range</option><option>$5,000 - $10,000</option><option>$10,000+</option></select></div>
-            <div><label className="text-[12px] font-semibold text-ink block mb-1">Tell us what you need</label><textarea rows={3} placeholder="Describe the web app you have in mind." className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand resize-none"></textarea></div>
+            <div><label className="text-[12px] font-semibold text-ink block mb-1">Tell us what you need</label><textarea rows={3} placeholder="Describe the web app you have in mind." required minLength={10} maxLength={2000} className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand resize-none"></textarea></div>
           </CaptchaForm>
         </div>
       </div>

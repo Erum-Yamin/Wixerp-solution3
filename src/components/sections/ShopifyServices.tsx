@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 
 const cards = [
   { title: "Store Setup, 30% off", desc: "Get every Shopify service at 30% off until 31 December 2026.", icon: ShoppingCart },
-  { title: "Shopify Development", desc: "New stores, redesigns, migrations, and ongoing support from a Shopify Select Partner.", icon: ShoppingCart },
+  { title: "Shopify Development", desc: "New stores, redesigns, migrations, and ongoing support from our Shopify team.", icon: ShoppingCart },
   { title: "Shopify App Development", desc: "Public and custom Shopify apps from a team with 25+ apps on the App Store.", icon: Box },
   { title: "Shopify Theme Development", desc: "Custom Online Store 2.0 themes that are fast, flexible, and easy to edit.", icon: Monitor },
   { title: "Shopify Custom App Development", desc: "Private apps built for your store: automation, integrations, and admin tools.", icon: Settings },
@@ -15,7 +15,7 @@ const cards = [
 
 export default function ShopifyServices() {
   return (
-    <section className="py-16 md:py-24 bg-white">
+    <section id="shopify-services" className="py-16 md:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 md:px-8">
         <div className="flex items-center gap-3 mb-4">
           <div className="w-8 h-[2px] bg-brand"></div>

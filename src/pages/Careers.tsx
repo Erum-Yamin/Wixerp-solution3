@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { 
   ArrowRight, CheckCircle, GraduationCap, Briefcase, Crown, BookOpen, 
   TrendingUp, Zap, User, Users, Target, MapPin, Phone,
-  Code, PenTool, Shield, Headphones, Megaphone, DollarSign
+  Code, PenTool, Headphones
 } from 'lucide-react';
 import { useState } from 'react';
 import CaptchaForm from '../components/forms/CaptchaForm';
@@ -12,15 +12,12 @@ export default function Careers() {
   const [activeTeam, setActiveTeam] = useState('All');
 
   const teams = [
-    { name: "Development team", desc: "Build with web, Shopify, Laravel, React, Flutter, and AI technologies.", icon: Code, location: "Karachi and Lahore" },
-    { name: "Design team", desc: "Shape user experiences, visual identities, and creative work.", icon: PenTool, location: "Karachi and Lahore" },
-    { name: "Quality team", desc: "Help keep products dependable through manual and automated testing.", icon: Shield, location: "Karachi and Lahore" },
-    { name: "Support team", desc: "Assist our clients and product users with technical and customer care.", icon: Headphones, location: "Karachi and Lahore" },
-    { name: "Marketing team", desc: "Grow audiences through search, paid campaigns, and useful content.", icon: Megaphone, location: "Karachi and Lahore" },
-    { name: "Sales team", desc: "Build client relationships and support business growth.", icon: DollarSign, location: "Karachi and Lahore" },
+    { name: "Development team", desc: "Build with web, Shopify, Laravel, React, Flutter, and AI technologies.", icon: Code, location: "Karachi" },
+    { name: "Design team", desc: "Shape user experiences, visual identities, and creative work.", icon: PenTool, location: "Karachi " },
+    { name: "Support team", desc: "Assist our clients and product users with technical and customer care.", icon: Headphones, location: "Karachi" },
   ];
 
-  const filters = ['All', 'Development', 'Design', 'Quality', 'Support', 'Marketing', 'Sales'];
+  const filters = ['All', 'Development', 'Design', 'Support'];
 
   const filteredTeams = activeTeam === 'All' 
     ? teams 
@@ -202,7 +199,7 @@ export default function Careers() {
           </div>
 
           {/* Team Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {filteredTeams.map((team, i) => (
               <div key={i} className="bg-white border border-line rounded-2xl p-5 flex items-center justify-between shadow-sm hover:shadow-md transition-shadow">
                 <div className="flex items-center gap-4">
@@ -242,22 +239,22 @@ export default function Careers() {
               className="space-y-4"
               renderSubmit={(isVerifying) => (
                 <div className="flex items-center justify-between pt-2">
-                  <p className="text-[10px] text-slate-text">We use your information for recruitment. Read our <a href="#" className="underline">privacy notice</a>.</p>
+                  <p className="text-[10px] text-slate-text">We use your information for recruitment. Read our <Link to="/privacy-policy" className="underline">privacy notice</Link>.</p>
                   <button type="submit" disabled={isVerifying} className="bg-blue-brand text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-blue-hover transition-colors disabled:opacity-60">Submit application</button>
                 </div>
               )}
             >
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div><label className="text-[12px] font-semibold text-ink block mb-1">Full name</label><input type="text" placeholder="Your name" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
-                <div><label className="text-[12px] font-semibold text-ink block mb-1">Email</label><input type="email" placeholder="you@email.com" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
+                <div><label className="text-[12px] font-semibold text-ink block mb-1">Full name</label><input type="text" placeholder="Your name" required minLength={2} maxLength={100} className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
+                <div><label className="text-[12px] font-semibold text-ink block mb-1">Email</label><input type="email" placeholder="you@email.com" required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div><label className="text-[12px] font-semibold text-ink block mb-1">Phone or WhatsApp</label><input type="text" placeholder="+92 300 1234567" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
-                <div><label className="text-[12px] font-semibold text-ink block mb-1">City</label><input type="text" placeholder="Karachi" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
+                <div><label className="text-[12px] font-semibold text-ink block mb-1">Phone or WhatsApp</label><input type="tel" placeholder="+92 300 1234567" pattern="(?=.*[0-9])[+0-9() .-]{7,24}" title="Enter a valid phone number." required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
+                <div><label className="text-[12px] font-semibold text-ink block mb-1">City</label><input type="text" placeholder="Karachi" required minLength={2} maxLength={100} className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div><label className="text-[12px] font-semibold text-ink block mb-1">Role you are interested in</label><select className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text"><option>Choose a role</option></select></div>
-                <div><label className="text-[12px] font-semibold text-ink block mb-1">Experience</label><select className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text"><option>Choose one</option></select></div>
+                <div><label className="text-[12px] font-semibold text-ink block mb-1">Role you are interested in</label><select required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text"><option value="">Choose a role</option><option>Development</option><option>Design</option><option>Support</option><option>Internship</option><option>Other</option></select></div>
+                <div><label className="text-[12px] font-semibold text-ink block mb-1">Experience</label><select required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text"><option value="">Choose one</option><option>Internship / Entry-level</option><option>1-3 years</option><option>3-5 years</option><option>5+ years</option></select></div>
               </div>
               <div><label className="text-[12px] font-semibold text-ink block mb-1">LinkedIn, GitHub or portfolio link</label><input type="url" placeholder="https://" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" /></div>
               <div><label className="text-[12px] font-semibold text-ink block mb-1">CV (PDF or Word, up to 5 MB)</label><div className="border border-line rounded-lg px-3 py-2 flex items-center gap-3 bg-white"><button type="button" className="bg-blue-light text-blue-brand text-[12px] font-semibold px-3 py-1 rounded">Choose File</button><span className="text-[12px] text-slate-text">No file chosen</span></div></div>
@@ -272,12 +269,9 @@ export default function Careers() {
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="flex items-center gap-3 mb-8"><div className="w-8 h-[2px] bg-blue-brand"></div><span className="text-[12px] font-bold tracking-widest text-slate-text uppercase">Where we work</span></div>
           <h2 className="text-3xl md:text-4xl font-semibold text-ink mb-10">Where our teams are based</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {[
               { city: "Karachi (HQ)", address: "1st Floor, 61 T, Block 6, PECHS, Karachi", flag: "🇵🇰" },
-              { city: "Lahore", address: "160 Pine Avenue, Lahore", flag: "🇵🇰" },
-              { city: "Houston", address: "United States", flag: "🇺🇸" },
-              { city: "Dubai", address: "United Arab Emirates", flag: "🇦🇪" },
             ].map((office, i) => (
               <div key={i} className="bg-[#f8fafc] border border-line rounded-xl p-5 flex items-center gap-3">
                 <span className="text-2xl">{office.flag}</span>

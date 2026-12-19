@@ -50,7 +50,7 @@ export default function Blogs() {
     },
     { 
       title: "H3 Technologies at Tech Show Madrid 2026: Shopify, ecommerce and AI at IFEMA", 
-      desc: "Highlights from our November 2026 visit to Tech Show Madrid, including time in the Shopify Partner Village.", 
+      desc: "Highlights from our November 2026 visit to Tech Show Madrid, including time in the Shopify exhibition area.", 
       date: "Nov 5, 2026", read: "4 min read", category: "Company news",
       image: "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600&h=400&fit=crop"
     },
@@ -87,11 +87,11 @@ export default function Blogs() {
   ];
 
   const comparisonRows = [
-    { label: "Communication", usual: "Hard to reach, unclear progress", h3: "A dedicated project manager with consistent updates" },
-    { label: "Scope & budget", usual: "Unexpected costs and shifting dates", h3: "Agreed deliverables and a clear quote before work begins" },
-    { label: "Experience", usual: "General developers learning as they go", h3: "16+ years in software, Shopify Select Partner, and 25+ of our own apps" },
-    { label: "Team", usual: "Changing freelancers throughout the project", h3: "An in-house team of designers, developers, and QA specialists" },
-    { label: "After launch", usual: "A handover with no ongoing help", h3: "Continued support and room to improve" },
+    { label: "Communication", usual: "Hard to reach, unclear progress", wixerp: "A dedicated project manager with consistent updates" },
+    { label: "Scope & budget", usual: "Unexpected costs and shifting dates", wixerp: "Agreed deliverables and a clear quote before work begins" },
+    { label: "Experience", usual: "General developers learning as they go", wixerp: "2+ years in software, Shopify expertise, and 25+ of our own apps" },
+    { label: "Team", usual: "Changing freelancers throughout the project", wixerp: "An in-house team of designers, developers, and QA specialists" },
+    { label: "After launch", usual: "A handover with no ongoing help", wixerp: "Continued support and room to improve" },
   ];
 
   return (
@@ -150,7 +150,7 @@ export default function Blogs() {
         </div>
       </section>
 
-      {/* 3. H3 VS THE USUAL EXPERIENCE */}
+      {/* 3. wixerp VS THE USUAL EXPERIENCE */}
       <section className="py-20 bg-[#f8fafc] border-y border-line">
         <div className="max-w-5xl mx-auto px-4 md:px-8">
           <div className="text-center mb-12">
@@ -173,7 +173,7 @@ export default function Blogs() {
                 </div>
                 <div className="flex items-start gap-2 text-[13px] text-slate-text">
                   <CheckCircle size={16} className="text-green-500 shrink-0 mt-0.5" />
-                  {row.h3}
+                  {row.wixerp}
                 </div>
               </div>
             ))}
@@ -181,7 +181,7 @@ export default function Blogs() {
 
           <div className="text-center mt-10">
             <Link to="/contact-us" className="bg-blue-brand text-white px-6 py-3 rounded-full font-semibold flex items-center gap-2 mx-auto w-fit hover:bg-blue-hover transition-colors">
-              Partner with our team <ArrowRight size={16} />
+              Work with our team <ArrowRight size={16} />
             </Link>
           </div>
         </div>

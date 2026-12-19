@@ -29,10 +29,10 @@ export default function MobileAppHero() {
               We create mobile experiences for iPhone and Android using a shared codebase, then help get them listed on the App Store and Google Play. Our own Textify app is available on both.
             </p>
             <div className="flex flex-wrap gap-3 mb-8">
-              <Link to="#consultation-form" className="bg-blue-brand text-white px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-blue-hover transition-colors">
+              <Link to="/contact-us" className="bg-blue-brand text-white px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-blue-hover transition-colors">
                 Discuss your app idea <ArrowRight size={16} />
               </Link>
-              <Link to="#" className="bg-white border border-line text-ink px-6 py-3 rounded-full font-semibold hover:bg-mist transition-colors">
+              <Link to="/portfolio" className="bg-white border border-line text-ink px-6 py-3 rounded-full font-semibold hover:bg-mist transition-colors">
                 Explore our projects
               </Link>
             </div>
@@ -146,8 +146,8 @@ export default function MobileAppHero() {
               Tell us what you’re planning. We’ll follow up to learn more, talk through timing, and prepare a free estimate.
             </p>
             <div className="space-y-3 text-sm text-slate-text">
-              <p className="flex items-center gap-2"><Mail size={16} className="text-blue-brand"/> info@h3techs.com</p>
-              <p className="flex items-center gap-2"><Phone size={16} className="text-blue-brand"/> +1 (346) 771-4288 (US)</p>
+              <p className="flex items-center gap-2"><Mail size={16} className="text-blue-brand"/> info@wixerp.com</p>
+              <p className="flex items-center gap-2"><Phone size={16} className="text-blue-brand"/> PK +923160217033</p>
             </div>
           </div>
           
@@ -163,23 +163,22 @@ export default function MobileAppHero() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
                 <label className="text-[12px] font-semibold text-ink block mb-1">Full name</label>
-                <input type="text" placeholder="Jane Smith" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" />
+                <input type="text" placeholder="Jane Smith" required minLength={2} maxLength={100} className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" />
               </div>
               <div>
                 <label className="text-[12px] font-semibold text-ink block mb-1">Work email</label>
-                <input type="email" placeholder="jane@company.com" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" />
+                <input type="email" placeholder="jane@company.com" required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" />
               </div>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
                 <label className="text-[12px] font-semibold text-ink block mb-1">Phone or WhatsApp</label>
-                <input type="text" placeholder="+1 555 123 4567" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" />
+                <input type="tel" placeholder="+1 555 123 4567" pattern="(?=.*[0-9])[+0-9() .-]{7,24}" title="Enter a valid phone number." required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" />
               </div>
               <div>
                 <label className="text-[12px] font-semibold text-ink block mb-1">Country</label>
-                <select className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text">
-                  <option>Select your country</option>
-                  <option>United States</option>
+                <select required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text">
+                  <option value="">Select your country</option>
                   <option>Pakistan</option>
                 </select>
               </div>
@@ -198,7 +197,7 @@ export default function MobileAppHero() {
             </div>
             <div>
               <label className="text-[12px] font-semibold text-ink block mb-1">Tell us what you need</label>
-              <textarea rows={3} placeholder="Describe the app you’d like to build." className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand resize-none"></textarea>
+              <textarea rows={3} placeholder="Describe the app you’d like to build." required minLength={10} maxLength={2000} className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand resize-none"></textarea>
             </div>
           </CaptchaForm>
         </div>

@@ -28,12 +28,12 @@ export default function ShopifyPlus() {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3">
-              <Link to="#" className="bg-brand text-white px-6 py-3 rounded-full text-[14px] font-semibold flex items-center justify-center gap-2 hover:bg-brand-hover transition-colors">
+              <Link to="/contact-us" className="bg-brand text-white px-6 py-3 rounded-full text-[14px] font-semibold flex items-center justify-center gap-2 hover:bg-brand-hover transition-colors">
                 Talk to a Plus specialist <ArrowRight size={16} />
               </Link>
-              <Link to="#" className="bg-white border border-line text-ink px-6 py-3 rounded-full text-[14px] font-semibold hover:bg-mist transition-colors text-center">
+              <a href="#shopify-services" className="bg-white border border-line text-ink px-6 py-3 rounded-full text-[14px] font-semibold hover:bg-mist transition-colors text-center">
                 Shopify Plus services
-              </Link>
+              </a>
             </div>
           </div>
 

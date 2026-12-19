@@ -1,5 +1,4 @@
-import { ArrowRight, Star } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Star } from 'lucide-react';
 
 const reviews = [
   { text: '"Working with Wixerp was a great experience from start to finish. They took the time to understand exactly what I needed, communicated clearly throughout, and delivered a polished, professional result that exceeded my expectations."', author: "EarthlySoul Elements", location: "United States" },
@@ -16,7 +15,7 @@ export default function ShopifyReviews() {
           <span className="text-[12px] font-bold tracking-widest text-slate-text uppercase">Client Reviews</span>
         </div>
         <h2 className="text-3xl md:text-4xl font-semibold text-ink mb-2">What clients say</h2>
-        <p className="text-[15px] text-slate-text mb-10">Verified reviews from our Shopify Partner Directory profile.</p>
+        <p className="text-[15px] text-slate-text mb-10">Verified reviews from merchants who use our Shopify services.</p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
           {reviews.map((review, i) => (
@@ -33,10 +32,6 @@ export default function ShopifyReviews() {
             </div>
           ))}
         </div>
-
-        <Link to="#" className="border border-line px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-mist transition-colors flex items-center gap-2 w-fit bg-white">
-          All reviews on Shopify Partner Directory <ArrowRight size={16} />
-        </Link>
       </div>
     </section>
   );

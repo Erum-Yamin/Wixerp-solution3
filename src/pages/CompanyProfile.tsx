@@ -9,9 +9,9 @@ import team5Image from '../assets/Team5.png';
 import team6Image from '../assets/Team6.png';
 import { 
   ArrowRight, Globe, Quote, Eye, Target, MessageSquare, 
-  FileText, CheckCircle, Star, MapPin, Download, Code, 
+  CheckCircle, Star, MapPin, Download, Code, 
   PenTool, TrendingUp, ShoppingCart, Users, Cloud, Headphones, 
-  ChevronRight, Search, PlayCircle, Shield, Bell, Box, Truck, Tag, Mail, Phone,
+  ChevronRight, Search, Mail, Phone,
   LayoutDashboard, PhoneCall, Settings
 } from 'lucide-react';
 
@@ -29,7 +29,7 @@ export default function CompanyProfile() {
         <div className="relative z-10 max-w-5xl mx-auto px-4 md:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
             <div className="flex items-center gap-2 mb-8">
-              <div className="w-8 h-8 bg-white rounded flex items-center justify-center text-blue-brand font-bold text-lg">wixerp</div>
+              <div className="min-w-[78px] h-8 px-2 bg-white rounded flex items-center justify-center text-blue-brand font-bold text-base whitespace-nowrap">Wixerp</div>
               <div className="flex flex-col leading-none">
                 <span className="text-white font-bold text-xl tracking-wide">Technologies</span>
                 <span className="text-[9px] text-white/80 tracking-widest uppercase">Trusted. Reliable. Results.</span>
@@ -48,14 +48,12 @@ export default function CompanyProfile() {
                 <div className="w-8 h-8 bg-black rounded flex items-center justify-center text-white font-bold text-xs">S</div>
                 <div className="flex flex-col leading-tight">
                   <span className="text-[10px] font-bold text-black uppercase tracking-wider">Shopify</span>
-                  <span className="text-[9px] text-gray-500 uppercase">Select Partner</span>
                 </div>
               </div>
               <div className="bg-white rounded-lg px-4 py-2 flex items-center gap-3">
                 <div className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-xs">M</div>
                 <div className="flex flex-col leading-tight">
                   <span className="text-[10px] font-bold text-black uppercase tracking-wider">Meta</span>
-                  <span className="text-[9px] text-gray-500 uppercase">Business Partner</span>
                 </div>
               </div>
             </div>
@@ -120,8 +118,8 @@ export default function CompanyProfile() {
         <div className="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
           <div>
             <div className="flex items-center gap-3 mb-4"><div className="w-8 h-[2px] bg-blue-brand"></div><span className="text-[12px] font-bold tracking-widest text-slate-text uppercase">About wixerp</span></div>
-            <h2 className="text-4xl md:text-5xl font-semibold text-ink leading-[1.1] mb-6">One partner for <br/>every part of your <span className="text-blue-brand">digital journey</span></h2>
-            <p className="text-[16px] text-slate-text leading-relaxed">Since 2010, we’ve focused on technology that makes work easier—and on staying close to our clients beyond launch.</p>
+            <h2 className="text-4xl md:text-5xl font-semibold text-ink leading-[1.1] mb-6">One team for <br/>every part of your <span className="text-blue-brand">digital journey</span></h2>
+            <p className="text-[16px] text-slate-text leading-relaxed">Since 2025, we’ve focused on technology that makes work easier—and on staying close to our clients beyond launch.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="bg-[#e6f0fa] border border-line rounded-2xl p-6">
@@ -147,8 +145,8 @@ export default function CompanyProfile() {
             <img src={mapImage} alt="World map showing our global reach" className="h-full w-full object-cover" />
           </div>
           <div className="flex flex-wrap gap-6 mt-6 justify-center">
-            <div className="flex items-center gap-2"><div className="w-2 h-2 rounded-full bg-blue-500"></div><span className="text-[12px] font-medium text-slate-text">Our offices: Houston, Dubai, Karachi (head office), Lahore</span></div>
-            <div className="flex items-center gap-2"><div className="w-2 h-2 rounded-full bg-cyan-500"></div><span className="text-[12px] font-medium text-slate-text">Where our clients are: US, Canada, UK, Europe, Gulf, Australia, Pakistan</span></div>
+            <div className="flex items-center gap-2"><div className="w-2 h-2 rounded-full bg-blue-500"></div><span className="text-[12px] font-medium text-slate-text">Our offices:  Karachi (head office), </span></div>
+            <div className="flex items-center gap-2"><div className="w-2 h-2 rounded-full bg-cyan-500"></div><span className="text-[12px] font-medium text-slate-text">Where our clients are: US, Canada, UK, Europe, Pakistan</span></div>
           </div>
         </div>
       </section>
@@ -253,13 +251,13 @@ export default function CompanyProfile() {
 
       {/* 5. SHOPIFY SECTION */}
       <section className="py-20 bg-blue-brand text-white">
-        <div className="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div>
              <div className="bg-white rounded-xl p-3 w-fit mb-8 flex items-center gap-3">
                 <div className="w-8 h-8 bg-black rounded flex items-center justify-center text-white font-bold text-xs">S</div>
-                <div className="flex flex-col leading-tight"><span className="text-[10px] font-bold text-black uppercase">Shopify</span><span className="text-[9px] text-gray-500 uppercase">Select Partner</span></div>
+                <div className="flex flex-col leading-tight"><span className="text-[10px] font-bold text-black uppercase">Shopify</span></div>
              </div>
-             <h2 className="text-4xl md:text-5xl font-bold leading-tight mb-6">Shopify partner <br/>and app maker</h2>
+             <h2 className="text-4xl md:text-5xl font-bold leading-tight mb-6">Shopify experts <br/>and app makers</h2>
              <p className="text-[16px] text-white/80 leading-relaxed mb-10 max-w-lg">We work with brands from their first Shopify store through to Shopify Plus. Building and publishing our own apps gives us hands-on experience with the platform.</p>
              
              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -275,24 +273,6 @@ export default function CompanyProfile() {
                  </div>
                ))}
              </div>
-          </div>
-          
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            {[
-              { title: "Store creation", desc: "Launch a Shopify shop designed to convert" },
-              { title: "Store refresh", desc: "Update the experience to help sales grow" },
-              { title: "Platform migration", desc: "Move your shop from WooCommerce, Magento, or elsewhere" },
-              { title: "Theme creation", desc: "Build a tailored Online Store 2.0 theme" },
-              { title: "Private apps", desc: "Custom features made for your store" },
-              { title: "Public apps", desc: "Create tools for the Shopify App Store" },
-              { title: "Shopify Plus", desc: "Extend checkout, B2B, Flow, and Markets" },
-              { title: "Ongoing care", desc: "Regular maintenance, updates, and refinements" },
-            ].map((item, i) => (
-              <div key={i} className="bg-white rounded-xl p-4 shadow-sm flex items-start gap-3">
-                <div className="w-8 h-8 rounded-full bg-blue-light text-blue-brand flex items-center justify-center shrink-0"><ShoppingCart size={14} /></div>
-                <div><h4 className="text-[13px] font-bold text-ink mb-1">{item.title}</h4><p className="text-[11px] text-slate-text leading-snug">{item.desc}</p></div>
-              </div>
-            ))}
           </div>
         </div>
       </section>
@@ -425,12 +405,8 @@ export default function CompanyProfile() {
           {/* Other Products Grid */}
           <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
              {[
-               { name: "Robo Call Pakistan", desc: "Automated voice calls", icon: Headphones, bg: "bg-blue-100", color: "text-blue-600" },
                { name: "Branded SMS Pakistan", desc: "Programmable SMS", icon: MessageSquare, bg: "bg-cyan-100", color: "text-cyan-600" },
                { name: "Smart AI Lead System", desc: "AI lead management", icon: Target, bg: "bg-indigo-100", color: "text-indigo-600" },
-               { name: "ISP Boost", desc: "RADIUS and billing", icon: Cloud, bg: "bg-blue-100", color: "text-blue-600" },
-               { name: "Easy ISP Billing", desc: "Billing for ISPs", icon: FileText, bg: "bg-slate-100", color: "text-slate-600" },
-               { name: "Survey Splash", desc: "Customer feedback", icon: CheckCircle, bg: "bg-teal-100", color: "text-teal-600" },
                { name: "Order Delivery Management", desc: "Ecommerce delivery", icon: ShoppingCart, bg: "bg-blue-100", color: "text-blue-600" },
              ].map((item, i) => (
                <div key={i} className="bg-white border border-line rounded-2xl p-5 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
@@ -469,26 +445,12 @@ export default function CompanyProfile() {
             <div className="bg-[#e6f0fa] border border-blue-brand/20 rounded-xl p-4"><p className="text-2xl font-bold text-ink mb-1">4</p><p className="text-[11px] text-slate-text">With the Built for Shopify badge</p></div>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { name: "Whatomation", desc: "Automated WhatsApp order notifications", icon: MessageSquare },
-              { name: "Robo Calls Pakistan", desc: "Order confirmation calls in Pakistan", icon: Headphones },
               { name: "Textify", desc: "Order updates on the official WhatsApp API", icon: MessageSquare },
-              { name: "Order Tracking Notifier", desc: "Branded tracking page and status alerts", icon: MapPin },
-              { name: "Branded SMS Pakistan", desc: "Branded SMS notifications", icon: MessageSquare },
-              { name: "KYC | Know Your Customer", desc: "Spot risky buyers, control checkout", icon: Shield },
-              { name: "Parcel Proof Video", desc: "Packing videos linked to each order", icon: PlayCircle },
               { name: "Cloud Call", desc: "Customer and orders on every call", icon: Globe },
-              { name: "H3 Order Confirmation", desc: "Verify orders, cut fake COD", icon: CheckCircle },
-              { name: "Assistify AI Sales Agent", desc: "24/7 AI shopping assistant", icon: Target },
-              { name: "Complaint Guru", desc: "Customer complaint management", icon: FileText },
-              { name: "RoboCall Biz Pakistan", desc: "Order confirmation robocalls", icon: Headphones },
-              { name: "Inventory Syncify", desc: "Sync inventory across stores", icon: Box },
-              { name: "Back In Stock Alerts", desc: "Restock alerts that win back sales", icon: Bell },
-              { name: "H3 Estimated Delivery", desc: "Delivery dates on product pages", icon: Truck },
-              { name: "APEX Fulfilment", desc: "Automatic order tags", icon: Tag },
-              { name: "H3 Order Feedback", desc: "Feedback after every order", icon: MessageSquare },
-              { name: "Customer Revive Notify", desc: "Win back customers with offers", icon: Users },
+              { name: "Wixerp Order Confirmation", desc: "Verify orders, cut fake COD", icon: CheckCircle },
+              { name: "Wixerp Order Feedback", desc: "Feedback after every order", icon: MessageSquare },
             ].map((app, i) => (
               <div key={i} className="bg-white border border-line rounded-2xl p-4 flex flex-col justify-between hover:shadow-md transition-shadow">
                 <div>
@@ -507,53 +469,13 @@ export default function CompanyProfile() {
         </div>
       </section>
 
-      {/* 8. WHAT OUR WORK DID (RESULTS) */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
-            <div>
-              <div className="flex items-center gap-3 mb-4"><div className="w-8 h-[2px] bg-blue-brand"></div><span className="text-[12px] font-bold tracking-widest text-slate-text uppercase">Results</span></div>
-              <h2 className="text-4xl md:text-5xl font-semibold text-ink leading-[1.1] mb-4">Results our clients <br/><span className="text-blue-brand">have achieved</span></h2>
-            </div>
-            <p className="text-[15px] text-slate-text max-w-sm">Outcome figures shared by clients and drawn from our project stories.</p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              { stat: "94%", desc: "of orders verified before shipping", brand: "ZENVY", tag: "Beauty, Spain", detail: "Spanish-language WhatsApp order checks and customer help supported by an AI agent.", result: "-68% 'where is my order?' messages" },
-              { stat: "+38%", desc: "increase in completed deliveries", brand: "RONIN", tag: "Mobile accessories", detail: "Cash-on-delivery orders are automatically confirmed before dispatch.", result: "-42% return-to-origin rate" },
-              { stat: "93%", desc: "of orders verified before shipping", brand: "K-Linen", tag: "Home textiles", detail: "Automated voice calls followed by WhatsApp checks help confirm each parcel.", result: "-46% refused COD parcels" },
-              { stat: "+3%", desc: "improvement in COD delivery rate", brand: "SNAPLET", tag: "Beauty, Spain", detail: "WhatsApp is used to confirm cash-on-delivery orders and share delivery updates.", result: "-20% refused and returned parcels" },
-            ].map((item, i) => (
-              <div key={i} className="border border-line rounded-2xl overflow-hidden flex flex-col bg-white shadow-sm">
-                <div className="bg-blue-brand p-6 text-white">
-                  <p className="text-4xl font-bold mb-1">{item.stat}</p>
-                  <p className="text-[11px] opacity-90">{item.desc}</p>
-                </div>
-                <div className="p-5 flex-1 flex flex-col justify-between">
-                  <div>
-                    <h4 className="text-lg font-bold text-ink mb-1">{item.brand}</h4>
-                    <p className="text-[10px] font-bold text-slate-text uppercase tracking-wider mb-3">{item.tag}</p>
-                    <p className="text-[13px] text-slate-text leading-relaxed mb-6">{item.detail}</p>
-                  </div>
-                  <div className="border-t border-line pt-4">
-                    <p className="text-[15px] font-bold text-blue-brand mb-1">{item.result.split(' ')[0]}</p>
-                    <p className="text-[11px] text-slate-text">{item.result.substring(item.result.indexOf(' ') + 1)}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* 9. CLIENTS (Brands that work with H3) */}
       <section className="py-20 bg-[#f8fafc] border-t border-line">
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
             <div>
               <div className="flex items-center gap-3 mb-4"><div className="w-8 h-[2px] bg-blue-brand"></div><span className="text-[12px] font-bold tracking-widest text-slate-text uppercase">Clients</span></div>
-              <h2 className="text-4xl md:text-5xl font-semibold text-ink leading-[1.1] mb-4">Businesses partnering <br/><span className="text-blue-brand">with H3</span></h2>
+              <h2 className="text-4xl md:text-5xl font-semibold text-ink leading-[1.1] mb-4">Businesses working <br/><span className="text-blue-brand">with H3</span></h2>
             </div>
             <p className="text-[15px] text-slate-text max-w-sm">We work with teams in retail, fashion, beauty, home goods, and manufacturing—from growing shops to global brands.</p>
           </div>
@@ -581,7 +503,7 @@ export default function CompanyProfile() {
               <div className="flex items-center gap-3 mb-4"><div className="w-8 h-[2px] bg-blue-brand"></div><span className="text-[12px] font-bold tracking-widest text-slate-text uppercase">Events</span></div>
               <h2 className="text-4xl md:text-5xl font-semibold text-ink leading-[1.1] mb-4">Meet our team at <span className="text-blue-brand">global tech events</span></h2>
             </div>
-            <p className="text-[15px] text-slate-text max-w-sm">We make time each year to connect face-to-face with businesses, founders, and industry partners.</p>
+            <p className="text-[15px] text-slate-text max-w-sm">We make time each year to connect face-to-face with businesses, founders, and industry leaders.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -651,8 +573,8 @@ export default function CompanyProfile() {
                </div>
                <div>
                   <Quote size={20} className="text-blue-brand/40 mb-2" />
-                  <p className="text-[14px] text-ink font-medium leading-relaxed mb-3">"Whether you are starting a project, joining our team or partnering with us, you will find people who keep their word and stay long after launch."</p>
-                  <p className="text-[13px] font-bold text-ink">Muhammad Hamid Ejaz</p>
+                  <p className="text-[14px] text-ink font-medium leading-relaxed mb-3">"Whether you are starting a project, joining our team or working with us, you will find people who keep their word and stay long after launch."</p>
+                  <p className="text-[13px] font-bold text-ink">Nehal Yasir</p>
                   <p className="text-[11px] text-slate-text">Chief Executive Officer</p>
                </div>
             </div>
@@ -666,36 +588,6 @@ export default function CompanyProfile() {
                 <Users size={14} className="text-blue-brand" />
                 <span className="text-[11px] font-semibold text-ink">Team certificates at wixerp Connect 2025, Karachi</span>
              </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 13. PARTNERS & MEMBERSHIPS */}
-      <section className="py-20 bg-[#f8fafc] border-y border-line">
-        <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
-            <div>
-              <div className="flex items-center gap-3 mb-4"><div className="w-8 h-[2px] bg-blue-brand"></div><span className="text-[12px] font-bold tracking-widest text-slate-text uppercase">Partners and memberships</span></div>
-              <h2 className="text-4xl md:text-5xl font-semibold text-ink leading-[1.1] mb-4">Trusted platform <br/><span className="text-blue-brand">partnerships</span></h2>
-            </div>
-            <p className="text-[15px] text-slate-text max-w-sm">Our partner relationships help clients access the tools and support available through Shopify and Meta.</p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              { name: "Shopify Select Partner", desc: "Recognized for our work on Shopify stores and apps.", icon: ShoppingCart },
-              { name: "Meta Business Partner", desc: "Access to Meta tools and WhatsApp Business capabilities used across our products.", icon: MessageSquare },
-              { name: "PSEB registered", desc: "Listed with the Pakistan Software Export Board.", icon: FileText },
-              { name: "P@SHA member", desc: "Part of Pakistan’s software and technology industry association.", icon: Users },
-            ].map((item, i) => (
-              <div key={i} className="bg-white border border-line rounded-2xl p-6 flex flex-col items-start shadow-sm">
-                 <div className="w-full h-16 bg-[#f8fafc] rounded-xl flex items-center justify-center mb-6 text-slate-text">
-                    <item.icon size={28} />
-                 </div>
-                 <h4 className="text-[15px] font-bold text-ink mb-2 flex items-center gap-1.5"><CheckCircle size={14} className="text-blue-brand" /> {item.name}</h4>
-                 <p className="text-[13px] text-slate-text leading-relaxed">{item.desc}</p>
-              </div>
-            ))}
           </div>
         </div>
       </section>
@@ -714,28 +606,24 @@ export default function CompanyProfile() {
           </div>
 
           <div className="space-y-4">
-             <div className="bg-white rounded-2xl p-6 text-ink flex items-center gap-4 shadow-lg">
+             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="bg-white rounded-2xl p-6 text-ink flex items-center gap-4 shadow-lg">
                 <div className="w-12 h-12 rounded-xl bg-blue-light flex items-center justify-center"><Mail size={24} className="text-blue-brand" /></div>
                 <div>
                   <p className="text-[11px] font-bold text-slate-text uppercase tracking-wider mb-1">Email</p>
                   <p className="text-xl font-bold">info@wixerp.com</p>
                 </div>
+                </div>
+                <div className="bg-white rounded-2xl p-6 text-ink flex items-center gap-4 shadow-lg">
+                 <div className="w-12 h-12 rounded-xl bg-blue-light flex items-center justify-center"><Phone size={24} className="text-blue-brand" /></div>
+                 <div>
+                   <p className="text-[11px] font-bold text-slate-text uppercase tracking-wider mb-1">Phone</p>
+                   <a href="tel:+923160217033" className="text-xl font-bold hover:text-blue-brand">+92 316 021 7033</a>
+                 </div>
+               </div>
              </div>
 
-             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {[
-                  { country: "United States", phone: "+1 (346) 771-4288", address: "1212 S Gordon St, Ste C, Alvin, TX 77511" },
-                  { country: "Karachi, Head Office", phone: "+92 21 3838 1016", address: "1st Floor 61 T, Block 6, PECHS, Karachi" },
-                  { country: "Lahore", phone: "+92 42 3806 8089", address: "160 Pine Avenue, Lahore" },
-                  { country: "United Arab Emirates", phone: "Dubai office", address: "For clients and partners in the Gulf" },
-                ].map((loc, i) => (
-                  <div key={i} className="bg-white/10 border border-white/20 rounded-2xl p-4 backdrop-blur-sm">
-                     <p className="text-[10px] font-bold text-white/80 uppercase tracking-wider mb-1">{loc.country}</p>
-                     <p className="text-[15px] font-bold text-white mb-1">{loc.phone}</p>
-                     <p className="text-[11px] text-white/80 leading-tight">{loc.address}</p>
-                  </div>
-                ))}
-             </div>
+            
           </div>
         </div>
       </section>

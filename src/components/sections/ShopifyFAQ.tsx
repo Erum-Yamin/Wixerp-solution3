@@ -4,7 +4,7 @@ import { Plus, X } from 'lucide-react';
 const faqs = [
   { q: "What does a Shopify agency do?", a: "A Shopify agency designs, builds, and grows Shopify stores — from new stores and redesigns to migrations, custom themes, apps, speed fixes, and monthly support. One team covers design, development, and support." },
   { q: "Why hire Shopify experts instead of doing it yourself?", a: "Shopify experts save you time and costly mistakes. We know the platform, the apps, and the best practices, so your store launches faster and is built to sell from day one." },
-  { q: "Is Wixerp an official Shopify Partner?", a: "Yes, Wixerp is a Shopify Select Partner. We are recognised for our expertise in building and growing Shopify stores and apps." },
+  { q: "What Shopify experience does Wixerp have?", a: "We build and grow Shopify stores and apps, drawing on hands-on platform experience and more than 25 of our own apps." },
   { q: "How much does it cost to hire a Shopify agency?", a: "Costs depend on the scope of your project. We provide a free, detailed quote after understanding your business needs. Get in touch to discuss your project." },
   { q: "Do you work with stores in the US?", a: "Yes, we work with businesses worldwide, including the US, UK, Europe, Australia, and the Middle East." },
   { q: "How do we get started?", a: "Simply reach out via the contact form. We'll discuss your goals, provide a plan and a free quote, and get your project moving." },

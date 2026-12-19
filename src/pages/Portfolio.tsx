@@ -2,6 +2,18 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { useState } from 'react';
+import shopifyStore1 from '../assets/Shopifystore1.webp';
+import shopifyStore2 from '../assets/Shopifystore2.webp';
+import shopifyStore3 from '../assets/Shopifystore3.webp';
+import website1 from '../assets/website1.webp';
+import website2 from '../assets/website2.webp';
+import website3 from '../assets/website3.webp';
+import webApp1 from '../assets/webapp1.webp';
+import webApp2 from '../assets/webappp2.webp';
+import webApp3 from '../assets/webapp3.webp';
+import mobileApp1 from '../assets/Mobileapp1.webp';
+import mobileApp2 from '../assets/Mobileapp2.webp';
+import mobileApp3 from '../assets/Mobileapp3.webp';
 
 export default function Portfolio() {
   const [activeFilter, setActiveFilter] = useState('All');
@@ -10,67 +22,88 @@ export default function Portfolio() {
 
   const projects = [
     {
-      title: "EarthlySoul Elements",
+      title: "Fashion Accessories Shopify Store",
       category: "Shopify",
-      desc: "A refreshed Shopify storefront and tailored app experience for a jewelry business in the United States.",
-      image: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600&h=400&fit=crop",
-      tags: ["Shopify", "App Development", "Store Design"]
+      desc: "An online shopping experience for accessories with clear product discovery and ecommerce presentation.",
+      image: shopifyStore1,
+      tags: ["Shopify", "Fashion", "Storefront"]
     },
     {
-      title: "ZENVY",
+      title: "Shopify Storefront Experience",
       category: "Shopify",
-      desc: "Spanish-language WhatsApp order checks and customer assistance supported by an AI agent.",
-      image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&h=400&fit=crop",
-      tags: ["Shopify", "WhatsApp API", "AI Agent"]
+      desc: "A commerce storefront showcasing product discovery, catalog browsing, and order workflows.",
+      image: shopifyStore2,
+      tags: ["Shopify", "Catalog", "Online Store"]
     },
     {
-      title: "LAAM",
-      category: "Web Apps",
-      desc: "A Shopify app that connects order updates with a large fashion marketplace.",
-      image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&h=400&fit=crop",
-      tags: ["Shopify App", "API Integration", "Notifications"]
-    },
-    {
-      title: "ALDO",
-      category: "Web Apps",
-      desc: "Connected business systems and a tailored order workflow for an international footwear company.",
-      image: "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&h=400&fit=crop",
-      tags: ["ERP Integration", "Order Management", "API"]
-    },
-    {
-      title: "Snaaplet",
+      title: "Shopify Commerce Management",
       category: "Shopify",
-      desc: "WhatsApp order verification and delivery messages for a cosmetics retailer.",
-      image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&h=400&fit=crop",
-      tags: ["Shopify", "WhatsApp", "COD"]
+      desc: "A Shopify store interface showing product browsing, order management, and checkout.",
+      image: shopifyStore3,
+      tags: ["Shopify", "Orders", "Ecommerce"]
     },
     {
-      title: "K-Linen",
-      category: "Shopify",
-      desc: "Automated voice calls and WhatsApp workflows for a home-textile company.",
-      image: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=600&h=400&fit=crop",
-      tags: ["Robo Calls", "WhatsApp", "Automation"]
-    },
-    {
-      title: "Wixerp Website",
+      title: "Restaurant Website",
       category: "Websites",
-      desc: "A company website and publishing platform created with React and Tailwind CSS.",
-      image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=400&fit=crop",
-      tags: ["React", "Tailwind CSS", "CMS"]
+      desc: "A food and dining website showcasing a restaurant's menu, services, and ordering options.",
+      image: website1,
+      tags: ["Restaurant", "Menu", "Food"]
     },
     {
-      title: "Textify Dashboard",
+      title: "Financial Services Website",
+      category: "Websites",
+      desc: "A financial services website presenting payment solutions, business information, and customer resources.",
+      image: website2,
+      tags: ["Finance", "Payments", "Services"]
+    },
+    {
+      title: "Business Book Website",
+      category: "Websites",
+      desc: "A book-focused website with product details, reviews, and reader resources.",
+      image: website3,
+      tags: ["Books", "Publishing", "Responsive"]
+    },
+    {
+      title: "Electronics Ecommerce App",
       category: "Web Apps",
-      desc: "A shared inbox and AI workspace for handling customer messages across channels.",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
-      tags: ["SaaS", "Dashboard", "AI"]
+      desc: "An electronics ecommerce web app with product offers, categories, and shopping tools.",
+      image: webApp1,
+      tags: ["Ecommerce", "Electronics", "Web App"]
     },
     {
-      title: "Cloud Call Mobile",
+      title: "Finance Management Dashboard",
+      category: "Web Apps",
+      desc: "A web-based financial dashboard for viewing payments, transactions, and business insights.",
+      image: webApp2,
+      tags: ["Finance", "Dashboard", "Web App"]
+    },
+    {
+      title: "Gaming Web Platform",
+      category: "Web Apps",
+      desc: "A gaming platform experience featuring game discovery, community activity, and products.",
+      image: webApp3,
+      tags: ["Gaming", "Community", "Web App"]
+    },
+    {
+      title: "Mobile Fitness App",
       category: "Mobile Apps",
-      desc: "A mobile extension for the Cloud Call business telephony platform.",
-      image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop",
-      tags: ["iOS", "Android", "VoIP"]
+      desc: "A fitness app interface for tracking workouts and health activity on mobile.",
+      image: mobileApp1,
+      tags: ["iOS", "Android", "Fitness"]
+    },
+    {
+      title: "Mobile Fashion Shopping App",
+      category: "Mobile Apps",
+      desc: "A mobile shopping app showcasing fashion collections, products, and a streamlined buying experience.",
+      image: mobileApp2,
+      tags: ["iOS", "Android", "Shopping"]
+    },
+    {
+      title: "Mobile Sports Store",
+      category: "Mobile Apps",
+      desc: "A mobile ecommerce experience for browsing and purchasing sports footwear.",
+      image: mobileApp3,
+      tags: ["Mobile App", "Ecommerce", "Sports"]
     },
   ];
 
@@ -123,7 +156,7 @@ export default function Portfolio() {
           </div>
 
           {/* Projects Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {filteredProjects.map((project, i) => (
               <div key={i} className="bg-white border border-line rounded-2xl overflow-hidden flex flex-col hover:shadow-lg transition-shadow group">
                 <div className="h-52 overflow-hidden relative">
@@ -150,12 +183,6 @@ export default function Portfolio() {
             ))}
           </div>
 
-          {/* Load More */}
-          <div className="text-center mt-12">
-            <button className="border border-line text-ink px-6 py-3 rounded-full text-sm font-semibold hover:bg-mist transition-colors inline-flex items-center gap-2">
-              Show more projects <ArrowRight size={16} />
-            </button>
-          </div>
         </div>
       </section>
 

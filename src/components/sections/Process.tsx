@@ -11,7 +11,7 @@ const steps = [
 
 export default function Process() {
   return (
-    <section className="bg-[#f8fafc] py-20 border-y border-line">
+    <section className="bg-[#f8fafc] py-12 md:py-16 border-y border-line">
       <div className="max-w-7xl mx-auto px-4 md:px-8 text-center">
         
         <div className="flex items-center justify-center gap-3 mb-4">
@@ -21,16 +21,16 @@ export default function Process() {
         <h2 className="text-3xl md:text-5xl font-semibold leading-tight mb-6">
           <span className="text-blue-brand">A complete solution,</span> <br/> not just software.
         </h2>
-        <p className="text-lg text-slate-text max-w-3xl mx-auto mb-16">
+        <p className="text-lg text-slate-text max-w-3xl mx-auto mb-10">
           Whether we build something new or set up one of our products, you get the whole job done — planned, built, connected to your tools, with training and support.
         </p>
 
-        <div className="relative flex flex-col md:flex-row justify-between items-start gap-8 md:gap-4 mb-20">
+        <div className="relative flex flex-col md:flex-row justify-between items-start gap-6 md:gap-4 mb-12">
           <div className="hidden md:block absolute top-[28px] left-[5%] right-[5%] h-[2px] bg-line z-0"></div>
 
           {steps.map((step, i) => (
             <div key={i} className="relative z-10 flex flex-col items-center text-center w-full md:w-1/6">
-              <div className="w-14 h-14 rounded-full bg-white border border-line flex items-center justify-center mb-4 shadow-sm">
+              <div className="w-14 h-14 rounded-full bg-white border border-line flex items-center justify-center mb-3 shadow-sm">
                 <step.icon size={22} className="text-blue-brand" />
               </div>
               <span className="text-[10px] font-bold text-slate-text mb-1">{step.num}</span>
@@ -40,10 +40,10 @@ export default function Process() {
           ))}
         </div>
 
-        <div className="mt-16">
-          <p className="text-xs font-bold tracking-widest text-slate-text uppercase mb-8">We connect to the tools you already use</p>
+        <div>
+          <p className="text-xs font-bold tracking-widest text-slate-text uppercase mb-5">We connect to the tools you already use</p>
           <div className="flex flex-wrap justify-center gap-3">
-            {['Shopify', 'WooCommerce', 'WordPress', 'Facebook', 'Instagram', 'WhatsApp', 'Google', 'Zoho', 'Hubspot', 'Your own systems by API'].map((tool, i) => (
+            {['Shopify', 'WooCommerce', 'WordPress', 'Facebook', 'Instagram', 'WhatsApp'].map((tool, i) => (
               <div key={i} className="flex items-center gap-2 bg-white border border-line px-4 py-2 rounded-full shadow-sm hover:border-blue-brand transition-colors cursor-default">
                 <span className="text-sm font-medium text-ink">{tool}</span>
               </div>

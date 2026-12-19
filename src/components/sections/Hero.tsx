@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="relative bg-white py-16 md:py-24 overflow-hidden border-b border-line">
+    <section className="relative bg-white py-12 md:py-16 overflow-hidden border-b border-line">
       <div 
         className="absolute inset-0 z-0 pointer-events-none opacity-[0.3]"
         style={{

@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
-import { ArrowRight, User, Layers, Globe, Quote, Eye, Target, MessageSquare, Wrench, FileText, Heart, ArrowUpRight, CheckCircle, Star, ShoppingBag, Shield } from 'lucide-react';
+import { ArrowRight, User, Layers, Globe, Quote, Eye, Target, MessageSquare, Wrench, FileText, Heart, ArrowUpRight, Star } from 'lucide-react';
 import ceoImage from '../assets/CEO.jpg';
 import mapImage from '../assets/Map.jpg';
 
@@ -18,8 +18,8 @@ export default function AboutUs() {
         
         <div className="relative z-10 max-w-5xl mx-auto px-4 md:px-8 text-center">
           <div className="inline-flex items-center gap-3 mb-6 bg-white border border-line px-4 py-1.5 rounded-full shadow-sm">
-            <div className="w-4 h-4 bg-blue-brand rounded-sm flex items-center justify-center text-white text-[8px] font-bold">h3</div>
-            <span className="text-[11px] font-bold tracking-widest text-slate-text uppercase">Meet H3 Technologies</span>
+            <div className="w-4 h-4 bg-blue-brand rounded-sm flex items-center justify-center text-white text-[8px] font-bold">wixerp</div>
+            <span className="text-[11px] font-bold tracking-widest text-slate-text uppercase">Meet wixerp Technologies</span>
           </div>
           
           <h1 className="text-3xl md:text-6xl font-semibold text-ink leading-[1.1] mb-6 tracking-tight">
@@ -27,28 +27,22 @@ export default function AboutUs() {
           </h1>
           
           <p className="text-[16px] md:text-[18px] text-slate-text leading-relaxed max-w-2xl mx-auto mb-8">
-            H3 began in 2010 with a straightforward goal: create useful technology and stand by the people who use it. That same idea continues to shape our work today.
+            wixerp began in 2025 with a straightforward goal: create useful technology and stand by the people who use it. That same idea continues to shape our work today.
           </p>
 
           <div className="flex flex-wrap justify-center gap-3 mb-12">
-            <Link to="#" className="bg-blue-brand text-white px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-blue-hover transition-colors">
+            <Link to="/contact-us" className="bg-blue-brand text-white px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-blue-hover transition-colors">
               Talk to our team <ArrowRight size={16} />
             </Link>
-            <Link to="#" className="bg-white border border-line text-ink px-6 py-3 rounded-full font-semibold hover:bg-mist transition-colors">
+            <Link to="/portfolio" className="bg-white border border-line text-ink px-6 py-3 rounded-full font-semibold hover:bg-mist transition-colors">
               Explore our work
             </Link>
-            <Link to="#" className="bg-white border border-line text-ink px-6 py-3 rounded-full font-semibold hover:bg-mist transition-colors">
+            <Link to="/company-profile" className="bg-white border border-line text-ink px-6 py-3 rounded-full font-semibold hover:bg-mist transition-colors">
               View our profile
             </Link>
           </div>
 
-          {/* Partner Logos */}
-          <div className="flex flex-wrap justify-center items-center gap-8 opacity-70">
-             <div className="flex items-center gap-2 grayscale hover:grayscale-0 transition-all"><span className="text-xl font-bold">Meta</span><span className="text-[10px] leading-tight font-medium">Business Partner</span></div>
-             <div className="flex items-center gap-2 grayscale hover:grayscale-0 transition-all"><span className="text-xl font-bold">Shopify</span><span className="text-[10px] leading-tight font-medium">Select Partner</span></div>
-             <div className="flex items-center gap-2 grayscale hover:grayscale-0 transition-all"><span className="text-xl font-bold">PSEB</span><span className="text-[10px] leading-tight font-medium">Registered</span></div>
-             <div className="flex items-center gap-2 grayscale hover:grayscale-0 transition-all"><span className="text-xl font-bold">P@SHA</span><span className="text-[10px] leading-tight font-medium">Member</span></div>
-          </div>
+          
         </div>
       </section>
 
@@ -56,8 +50,8 @@ export default function AboutUs() {
       <section className="relative z-20 -mt-10 mb-20">
         <div className="max-w-4xl mx-auto px-4 md:px-8">
           <div className="bg-white border border-line rounded-2xl shadow-lg grid grid-cols-2 md:grid-cols-4 divide-x divide-line overflow-hidden">
-            <div className="p-6 text-center"><p className="text-3xl font-bold text-ink mb-1">16+</p><p className="text-[11px] text-slate-text">Years creating software</p></div>
-            <div className="p-6 text-center"><p className="text-3xl font-bold text-ink mb-1">5000+</p><p className="text-[11px] text-slate-text">Businesses served</p></div>
+            <div className="p-6 text-center"><p className="text-3xl font-bold text-ink mb-1">2+</p><p className="text-[11px] text-slate-text">Years creating software</p></div>
+            <div className="p-6 text-center"><p className="text-3xl font-bold text-ink mb-1">100+</p><p className="text-[11px] text-slate-text">Businesses served</p></div>
             <div className="p-6 text-center"><p className="text-3xl font-bold text-ink mb-1">25+</p><p className="text-[11px] text-slate-text">Shopify apps published</p></div>
             <div className="p-6 text-center"><p className="text-3xl font-bold text-ink mb-1">486+</p><p className="text-[11px] text-slate-text">Merchant reviews · 4.9 rating</p></div>
           </div>
@@ -76,7 +70,7 @@ export default function AboutUs() {
                 <span className="text-[12px] font-bold tracking-widest text-slate-text uppercase">How we got here</span>
               </div>
               <h2 className="text-3xl md:text-4xl font-semibold text-ink leading-tight mb-6">
-                Growing from a small team <br/> to a worldwide partner
+                Growing from a small team <br/> to a worldwide team
               </h2>
               <p className="text-[15px] text-slate-text leading-relaxed">
                 Our ambition was never to be the biggest agency. We focused on doing thoughtful work and earning long-term trust. Many new projects have come through returning clients and their recommendations.
@@ -90,10 +84,10 @@ export default function AboutUs() {
             
             <div className="space-y-8">
               {[
-                { year: "2010", title: "Our first websites", desc: "H3 started with a small group creating websites and software for nearby businesses. We made a point of being there when clients needed help, and that commitment remains.", icon: User },
+                { year: "2025", title: "Our first websites", desc: "Wixerp started with a small group creating websites and software for nearby businesses. We made a point of being there when clients needed help, and that commitment remains.", icon: User },
                 { year: "THEN", title: "Expanding alongside our clients", desc: "As clients' needs changed, we grew into ecommerce, web and mobile apps, ERP tools, and cloud services. Their trust helped shape the skills we offer today.", icon: Layers },
-                { year: "THEN", title: "Building lasting partnerships", desc: "We joined the Meta Business Partner and Shopify Select Partner programs, then began creating apps for Shopify merchants around the world.", icon: Globe },
-                { year: "THEN", title: "Creating products of our own", desc: "Products such as Textify, Cloud Call, Robo Call Pakistan, Branded SMS Pakistan, and ISP Boost gave us first-hand experience supporting software after release.", icon: Layers },
+                { year: "THEN", title: "Building lasting relationships", desc: "We earned recognition from Meta and Shopify, then began creating apps for Shopify merchants around the world.", icon: Globe },
+                { year: "THEN", title: "Creating products of our own", desc: "Building our own software products gave us first-hand experience supporting software after release.", icon: Layers },
                 { year: "TODAY", title: "A global team across four offices", desc: "With teams in Houston, Dubai, Karachi, and Lahore, we support thousands of businesses, including clients who bring our specialists into their teams.", icon: Globe },
               ].map((item, i) => (
                 <div key={i} className="relative pl-16">
@@ -130,14 +124,14 @@ export default function AboutUs() {
               </div>
               <Quote size={32} className="text-blue-brand/30 mb-4" />
               <p className="text-[16px] text-slate-text leading-relaxed mb-4 italic">
-                "When we started H3 in 2010, the goal was simple: build software that actually helps the business using it, and be there when clients need us. That has not changed. What has changed is how far our work now travels, from websites and Shopify stores for brands abroad to our own products that thousands of businesses use every day."
+                "When we started wixerp in 2025, the goal was simple: build software that actually helps the business using it, and be there when clients need us. That has not changed. What has changed is how far our work now travels, from websites and Shopify stores for brands abroad to our own products that thousands of businesses use every day."
               </p>
               <p className="text-[16px] text-slate-text leading-relaxed mb-8 italic">
-                "I am proud of the team we have built in Karachi and Lahore. They learn fast, speak plainly and care about the result as much as the client does. Whether you are starting a project, joining our team or partnering with us, you will find people who keep their word and stay long after launch. Thank you for trusting us."
+                "I am proud of the team we have built in Karachi and Lahore. They learn fast, speak plainly and care about the result as much as the client does. Whether you are starting a project, joining our team or working with us, you will find people who keep their word and stay long after launch. Thank you for trusting us."
               </p>
               <div className="flex items-center justify-between border-t border-line pt-4">
                 <div>
-                  <p className="text-[15px] font-bold text-ink">Muhammad Hamid Ejaz</p>
+                  <p className="text-[15px] font-bold text-ink">Muhammad Nehal Yasir</p>
                   <p className="text-[13px] text-slate-text">Chief Executive Officer, wixerp Technologies</p>
                 </div>
                 <div className="w-8 h-8 rounded bg-[#0a66c2] flex items-center justify-center text-white cursor-pointer hover:bg-blue-700"><span className="text-[12px] font-bold">in</span></div>
@@ -207,13 +201,8 @@ export default function AboutUs() {
             {[
               { name: "Textify", desc: "Manage customer conversations from one inbox", icon: MessageSquare, color: "bg-orange-100 text-orange-600" },
               { name: "Cloud Call", desc: "Run your call center through a browser", icon: Globe, color: "bg-blue-100 text-blue-600" },
-              { name: "Robo Call Pakistan", desc: "Reach customers with automated voice calls", icon: Globe, color: "bg-blue-100 text-blue-600" },
               { name: "Branded SMS Pakistan", desc: "Branded SMS campaigns and messaging automation", icon: MessageSquare, color: "bg-cyan-100 text-cyan-600" },
               { name: "Smart AI Lead System", desc: "Organize and manage sales leads with AI", icon: Target, color: "bg-indigo-100 text-indigo-600" },
-              { name: "ISP Boost", desc: "A RADIUS and business toolkit for internet providers", icon: Globe, color: "bg-blue-100 text-blue-600" },
-              { name: "Survey Splash", desc: "Gather customer opinions and respond to them", icon: CheckCircle, color: "bg-teal-100 text-teal-600" },
-              { name: "Order Delivery Management", desc: "Coordinate deliveries with less manual effort", icon: ShoppingBag, color: "bg-blue-100 text-blue-600" },
-              { name: "Easy ISP Billing", desc: "Straightforward billing tools for ISPs", icon: Shield, color: "bg-slate-100 text-slate-600" },
             ].map((item, i) => (
               <Link key={i} to="#" className="border border-line rounded-2xl p-4 flex items-center gap-3 hover:border-blue-brand transition-colors bg-white group">
                 <div className={`w-10 h-10 rounded-xl ${item.color} flex items-center justify-center shrink-0`}><item.icon size={18} /></div>
@@ -251,26 +240,13 @@ export default function AboutUs() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 md:px-8 text-center">
           <div className="flex items-center justify-center gap-3 mb-4"><div className="w-6 h-[2px] bg-blue-brand"></div><span className="text-[12px] font-bold tracking-widest text-slate-text uppercase">People we work with</span></div>
-          <h2 className="text-3xl md:text-5xl font-semibold text-ink leading-tight mb-12">Businesses that choose us <br/> as a long-term partner</h2>
-          
-          {/* Brand Logos */}
-          <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12 mb-16 opacity-60">
-            <span className="text-xl font-bold">EARTHLY SOUL</span>
-            <span className="text-xl font-bold">ZENVY</span>
-            <span className="text-xl font-bold">SNAPLET</span>
-            <span className="text-xl font-bold">RONIN</span>
-            <span className="text-xl font-bold">K-Linen</span>
-            <span className="text-xl font-bold">LAAM</span>
-            <span className="text-xl font-bold">ALDO</span>
-            <span className="text-xl font-bold">Shomi</span>
-            <span className="text-xl font-bold">WALKEAZE</span>
-            <span className="text-xl font-bold">Zubaida's</span>
-          </div>
+          <h2 className="text-3xl md:text-5xl font-semibold text-ink leading-tight mb-12">Businesses that choose us <br/> for the long term</h2>
+
 
           {/* Reviews */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
             {[
-              { text: '"Working with H3 Technologies was a great experience from start to finish. They took the time to understand exactly what I needed, communicated clearly throughout, and delivered a polished, professional result that exceeded my expectations."', author: "EarthlySoul Elements", location: "United States" },
+              { text: '"Working with wixerp Technologies was a great experience from start to finish. They took the time to understand exactly what I needed, communicated clearly throughout, and delivered a polished, professional result that exceeded my expectations."', author: "EarthlySoul Elements", location: "United States" },
               { text: '"This has been a great experience. ...The communication has been excellent. I love every aspect of the work that has been done to my site. I will be using them again."', author: "Fusion Gourmet LLC", location: "United States" },
               { text: '"They have great services with KYC and Robocall confirmation on top of the list. It has greatly helped in our order confirmation which used to be a hassle before but with H3, it\'s been quite smooth."', author: "ALDO", location: "Pakistan" },
             ].map((review, i) => (
@@ -284,7 +260,6 @@ export default function AboutUs() {
               </div>
             ))}
           </div>
-          <div className="mt-8 text-center"><Link to="#" className="text-[14px] font-semibold text-blue-brand hover:underline">Read our case studies &rarr;</Link></div>
         </div>
       </section>
 
@@ -302,7 +277,7 @@ export default function AboutUs() {
               Get a free consultation <ArrowRight size={18} />
             </button>
             <button className="bg-transparent border border-white/50 text-white px-6 py-3 rounded-full font-semibold flex items-center justify-center gap-2 hover:bg-white/10 transition-colors">
-              info@h3techs.com
+              info@wixerp.com
             </button>
           </div>
         </div>

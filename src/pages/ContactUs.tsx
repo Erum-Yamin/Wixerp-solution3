@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { Mail, Phone } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import CaptchaForm from '../components/forms/CaptchaForm';
 
 export default function ContactUs() {
@@ -41,32 +42,28 @@ export default function ContactUs() {
                 <div className="w-10 h-10 rounded-full bg-[#e6f0fa] flex items-center justify-center text-green-500 shrink-0"><Phone size={16} /></div>
                 <div>
                   <p className="text-[11px] text-slate-text">Message us on WhatsApp</p>
-                  <p className="text-[13px] font-bold text-ink">+92 21 3838 1016</p>
+                  <p className="text-[13px] font-bold text-ink">+92 316 021 7033</p>
                 </div>
               </div>
             </div>
 
             {/* Map & Offices */}
             <div className="bg-white border border-line rounded-3xl p-6 shadow-sm">
-              <p className="text-[11px] font-bold tracking-widest text-slate-text uppercase mb-4">Find our offices</p>
+              <p className="text-[11px] font-bold tracking-widest text-slate-text uppercase mb-4">Find our office</p>
               {/* Map Placeholder */}
               <div className="w-full h-40 bg-[#e5e5e5] rounded-xl mb-6 flex items-center justify-center text-[12px] text-slate-text relative overflow-hidden">
                  {/* Simple Dotted Map CSS */}
                  <div className="absolute inset-0 opacity-20" style={{ backgroundImage: 'radial-gradient(#000 1px, transparent 1px)', backgroundSize: '10px 10px' }}></div>
-                 <span className="relative z-10">Office locations</span>
+                 <span className="relative z-10">Karachi office</span>
               </div>
               
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 gap-4">
                 {[
-                  { country: "United States", address: "1212 S Gordon St, Ste C, Alvin, TX 77511", phone: "+1 (346) 771-4288" },
-                  { country: "Pakistan (HQ)", address: "1st Floor, 61 T, Block 6, PECHS, Karachi", phone: "+92 21 3838 1016" },
-                  { country: "Dubai, United Arab Emirates", address: "Our office in the Gulf", phone: "" },
-                  { country: "Lahore, Pakistan", address: "160 Pine Avenue, Lahore", phone: "+92 42 3805 8089" },
+                  { country: "Karachi (Head Office)", address: "1st Floor, 61 T, Block 6, PECHS, Karachi" },
                 ].map((loc, i) => (
                   <div key={i} className="bg-[#f8fafc] rounded-xl p-3 border border-line">
                     <p className="text-[12px] font-bold text-ink mb-1">{loc.country}</p>
                     <p className="text-[11px] text-slate-text leading-tight mb-1">{loc.address}</p>
-                    {loc.phone && <p className="text-[11px] text-blue-brand font-semibold mt-1 flex items-center gap-1"><Phone size={10} /> {loc.phone}</p>}
                   </div>
                 ))}
               </div>
@@ -87,7 +84,7 @@ export default function ContactUs() {
                       <p className="text-[11px] text-slate-text">We’ll only use your information to respond.</p>
                       <button type="submit" disabled={isVerifying} className="bg-blue-brand text-white px-8 py-3 rounded-full text-sm font-bold hover:bg-blue-hover transition-colors w-full sm:w-auto disabled:opacity-60">Send your message</button>
                     </div>
-                    <p className="text-[10px] text-slate-text text-center sm:text-left mt-2">When you submit this form, we may use your details to reply. Read our <a href="#" className="underline">privacy notice</a>.</p>
+                    <p className="text-[10px] text-slate-text text-center sm:text-left mt-2">When you submit this form, we may use your details to reply. Read our <Link to="/privacy-policy" className="underline">privacy notice</Link>.</p>
                   </>
                 )}
               >
@@ -95,11 +92,11 @@ export default function ContactUs() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
                     <label className="text-[12px] font-semibold text-ink block mb-1">Full name</label>
-                    <input type="text" placeholder="Jane Smith" className="w-full border border-line rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-blue-brand bg-white" />
+                    <input type="text" placeholder="Jane Smith" required minLength={2} maxLength={100} className="w-full border border-line rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-blue-brand bg-white" />
                   </div>
                   <div>
                     <label className="text-[12px] font-semibold text-ink block mb-1">Work email</label>
-                    <input type="email" placeholder="jane@company.com" className="w-full border border-line rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-blue-brand bg-white" />
+                    <input type="email" placeholder="jane@company.com" required className="w-full border border-line rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-blue-brand bg-white" />
                   </div>
                 </div>
 
@@ -107,12 +104,12 @@ export default function ContactUs() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
                     <label className="text-[12px] font-semibold text-ink block mb-1">Phone or WhatsApp</label>
-                    <input type="text" placeholder="+1 555 123 4567" className="w-full border border-line rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-blue-brand bg-white" />
+                    <input type="tel" placeholder="+1 555 123 4567" pattern="(?=.*[0-9])[+0-9() .-]{7,24}" title="Enter a valid phone number." required className="w-full border border-line rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-blue-brand bg-white" />
                   </div>
                   <div>
                     <label className="text-[12px] font-semibold text-ink block mb-1">Country</label>
-                    <select className="w-full border border-line rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text">
-                      <option>Select your country</option>
+                    <select required className="w-full border border-line rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text">
+                      <option value="">Select your country</option>
                       <option>United States</option>
                       <option>Pakistan</option>
                       <option>United Arab Emirates</option>
@@ -129,23 +126,23 @@ export default function ContactUs() {
                 {/* What do you need */}
                 <div>
                   <label className="text-[12px] font-semibold text-ink block mb-2">Which areas can we help with? (select all that apply)</label>
-                  
-                  <p className="text-[10px] font-bold text-slate-text uppercase tracking-wider mb-2">Services</p>
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    {['Shopify Development', 'Custom Website Design', 'Ecommerce Development', 'Web App Development', 'Mobile App Development', 'UI/UX & Branding', 'ERP Solutions', 'Cloud Services', 'Website Optimization', 'Digital Marketing', 'Voice Services', 'Staff Augmentation'].map((service, i) => (
-                      <button type="button" key={i} className="bg-white border border-line hover:border-blue-brand hover:text-blue-brand rounded-full px-3 py-1.5 text-[11px] font-medium text-slate-text transition-colors">
-                        {service}
-                      </button>
-                    ))}
-                  </div>
+                  <div className="space-y-3">
+                    <details className="rounded-lg border border-line bg-white">
+                      <summary className="flex cursor-pointer list-none items-center justify-between px-3 py-2.5 text-sm font-medium text-ink">
+                        Services
+                        <span aria-hidden="true" className="text-slate-text">+</span>
+                      </summary>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 border-t border-line p-3">
+                        {['Shopify Development', 'Custom Website Design', 'Ecommerce Development', 'Web App Development', 'Mobile App Development', 'UI/UX & Branding', 'ERP Solutions', 'Cloud Services', 'Website Optimization', 'Digital Marketing', 'Voice Services', 'Staff Augmentation'].map((service) => (
+                          <label key={service} className="flex cursor-pointer items-center gap-2 rounded-md px-2 py-1.5 text-[12px] text-slate-text hover:bg-[#f8fafc]">
+                            <input type="checkbox" name="services" value={service} className="accent-blue-600" />
+                            {service}
+                          </label>
+                        ))}
+                      </div>
+                    </details>
 
-                  <p className="text-[10px] font-bold text-slate-text uppercase tracking-wider mb-2">Products</p>
-                  <div className="flex flex-wrap gap-2">
-                    {['Textify', 'Cloud Call', 'Robo Call Pakistan', 'Branded SMS Pakistan', 'Smart AI Lead System', 'ISP Boost', 'Survey Splash', 'Order Delivery Management', 'Easy ISP Billing', 'Our Shopify apps', 'Our WordPress plugins'].map((product, i) => (
-                      <button type="button" key={i} className="bg-white border border-line hover:border-blue-brand hover:text-blue-brand rounded-full px-3 py-1.5 text-[11px] font-medium text-slate-text transition-colors">
-                        {product}
-                      </button>
-                    ))}
+                   
                   </div>
                 </div>
 
@@ -153,7 +150,7 @@ export default function ContactUs() {
                 <div>
                   <label className="text-[12px] font-semibold text-ink block mb-1">Budget (optional)</label>
                   <select className="w-full border border-line rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text">
-                    <option>Select a budget range</option>
+                    <option value="">Select a budget range</option>
                     <option>Under $5,000</option>
                     <option>$5,000 - $10,000</option>
                     <option>$10,000 - $25,000</option>
@@ -164,7 +161,7 @@ export default function ContactUs() {
                 {/* Message */}
                 <div>
                   <label className="text-[12px] font-semibold text-ink block mb-1">How can we help?</label>
-                  <textarea rows={4} placeholder="Share a little about your project or tell us which product you’d like to explore." className="w-full border border-line rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-blue-brand bg-white resize-none"></textarea>
+                  <textarea rows={4} placeholder="Share a little about your project or tell us which product you’d like to explore." required minLength={10} maxLength={2000} className="w-full border border-line rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:border-blue-brand bg-white resize-none"></textarea>
                 </div>
 
               </CaptchaForm>

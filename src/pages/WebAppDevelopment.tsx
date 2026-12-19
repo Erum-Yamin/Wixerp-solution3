@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import WebAppHero from '../components/sections/WebAppHero';
-import { ArrowRight, ExternalLink, Plus, X, Monitor, ShoppingCart, Layers, FileText, Code, GraduationCap, Settings } from 'lucide-react';
+import { ArrowRight, Plus, X, Monitor, ShoppingCart, Layers, FileText, Code, GraduationCap, Settings } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useState } from 'react';
 
@@ -28,18 +28,7 @@ const steps = [
   { num: "04", title: "Go live and improve", desc: "After testing, we launch the app, guide your team, and help make it better over time." },
 ];
 
-const tools = ["React", "Next.js", "Vue", "Laravel", "Node.js", "PostgreSQL", "MySQL", "Redis", "AWS"];
-const works = [
-  { name: "EarthlySoul Elements", desc: "Custom Shopify product experience", logo: "🌍" },
-  { name: "ZENVY", desc: "WhatsApp order confirmation", logo: "Z" },
-  { name: "Snaaplet", desc: "Cash-on-delivery confirmation with Textify", logo: "S" },
-  { name: "RONIN", desc: "Automated cash-on-delivery orders", logo: "R" },
-  { name: "K-Linen", desc: "Automated calls and WhatsApp", logo: "K" },
-  { name: "LAAM", desc: "Shopify app and order updates", logo: "L" },
-  { name: "ALDO", desc: "Systems integration", logo: "A" },
-  { name: "Shomi", desc: "Custom apps & integrations", logo: "S" },
-  { name: "Zubaidas", desc: "Ecommerce store", logo: "Z" },
-];
+const tools = ["React", "Next.js", "Laravel", "Node.js", "PostgreSQL", "MySQL"];
 const faqs = [
   { q: "Could we begin with a small first version?", a: "Absolutely. We can focus on the essential features, put your idea in front of users, and plan what comes next using their feedback." },
   { q: "How will I know how the work is progressing?", a: "You’ll see regular demos as we complete short development stages, receive a weekly progress note, and can contact us whenever needed." },
@@ -117,30 +106,6 @@ export default function WebAppDevelopment() {
             <div className="flex flex-wrap gap-2">
               {tools.map((tool, i) => (<span key={i} className="bg-white border border-line px-4 py-1.5 rounded-full text-[12px] font-medium text-ink shadow-sm hover:border-blue-brand transition-colors">{tool}</span>))}
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. RECENT WORK */}
-      <section className="py-16 md:py-24 bg-white border-t border-line">
-        <div className="max-w-7xl mx-auto px-4 md:px-8">
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
-            <div>
-              <div className="flex items-center gap-3 mb-4"><div className="w-8 h-[2px] bg-blue-brand"></div><span className="text-[12px] font-bold tracking-widest text-slate-text uppercase">Selected projects</span></div>
-              <h2 className="text-3xl md:text-4xl font-semibold text-ink">A look at what <span className="text-blue-brand">we’ve made</span></h2>
-            </div>
-            <Link to="#" className="bg-white border border-line px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-mist transition-colors flex items-center gap-2 w-fit">Browse our work <ArrowRight size={16} /></Link>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-            {works.map((item, i) => (
-              <div key={i} className="border border-line rounded-2xl p-5 hover:shadow-md transition-shadow bg-white cursor-pointer group">
-                <div className="flex items-center gap-4 mb-3">
-                  <div className="w-10 h-10 rounded-full bg-mist flex items-center justify-center font-bold text-slate-text shrink-0 border border-line">{item.logo}</div>
-                  <h4 className="text-[14px] font-bold text-ink">{item.name}</h4>
-                </div>
-                <div className="flex justify-between items-end"><p className="text-[12px] text-slate-text leading-snug">{item.desc}</p><ExternalLink size={14} className="text-blue-brand opacity-0 group-hover:opacity-100 transition-opacity shrink-0" /></div>
-              </div>
-            ))}
           </div>
         </div>
       </section>

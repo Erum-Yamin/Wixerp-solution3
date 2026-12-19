@@ -23,10 +23,10 @@ export default function WebsiteDesignHero() {
               We design and build business websites that load fast, rank well in search, and make it easy for people to get in touch. Every site is built around your customers first — then we choose the platform that fits your team.
             </p>
             <div className="flex gap-3">
-              <Link to="#consultation-form" className="bg-brand text-white px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-brand-hover transition-colors">
+              <Link to="/contact-us" className="bg-brand text-white px-6 py-3 rounded-full font-semibold flex items-center gap-2 hover:bg-brand-hover transition-colors">
                 Get a free consultation <ArrowRight size={16} />
               </Link>
-              <Link to="#" className="bg-white border border-line text-ink px-6 py-3 rounded-full font-semibold hover:bg-mist transition-colors">
+              <Link to="/shopify" className="bg-white border border-line text-ink px-6 py-3 rounded-full font-semibold hover:bg-mist transition-colors">
                 See our work
               </Link>
             </div>
@@ -105,7 +105,7 @@ export default function WebsiteDesignHero() {
             <p className="text-slate-text leading-relaxed mb-8">Tell us a little about your project. We'll get back to you with questions, a timeline, and a free quote.</p>
             <div className="space-y-3 text-sm">
               <p className="flex items-center gap-2 text-slate-text"><Mail size={16} className="text-brand"/> info@wixerp.com</p>
-              <p className="flex items-center gap-2 text-slate-text"><Phone size={16} className="text-brand"/> +1 (346) 771-4288 (US)</p>
+              <p className="flex items-center gap-2 text-slate-text"><Phone size={16} className="text-brand"/> +923160217033 </p>
             </div>
           </div>
           
@@ -121,22 +121,22 @@ export default function WebsiteDesignHero() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
                 <label className="text-[12px] font-semibold text-ink block mb-1">Full name</label>
-                <input type="text" placeholder="Jane Smith" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" />
+                <input type="text" placeholder="Jane Smith" required minLength={2} maxLength={100} className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" />
               </div>
               <div>
                 <label className="text-[12px] font-semibold text-ink block mb-1">Work email</label>
-                <input type="email" placeholder="jane@company.com" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" />
+                <input type="email" placeholder="jane@company.com" required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" />
               </div>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
                 <label className="text-[12px] font-semibold text-ink block mb-1">Phone or WhatsApp</label>
-                <input type="text" placeholder="+1 555 123 4567" className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" />
+                <input type="tel" placeholder="+1 555 123 4567" pattern="(?=.*[0-9])[+0-9() .-]{7,24}" title="Enter a valid phone number." required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand" />
               </div>
               <div>
                 <label className="text-[12px] font-semibold text-ink block mb-1">Country</label>
-                <select className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text">
-                  <option>Select your country</option>
+                <select required className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand bg-white text-slate-text">
+                  <option value="">Select your country</option>
                   <option>United States</option>
                   <option>Pakistan</option>
                 </select>
@@ -156,7 +156,7 @@ export default function WebsiteDesignHero() {
             </div>
             <div>
               <label className="text-[12px] font-semibold text-ink block mb-1">Tell us what you need</label>
-              <textarea rows={3} placeholder="A few lines about what you need for Custom Website Design." className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand resize-none"></textarea>
+              <textarea rows={3} placeholder="A few lines about what you need for Custom Website Design." required minLength={10} maxLength={2000} className="w-full border border-line rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-blue-brand resize-none"></textarea>
             </div>
           </CaptchaForm>
         </div>

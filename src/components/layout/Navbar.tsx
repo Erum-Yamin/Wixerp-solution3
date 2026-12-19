@@ -46,7 +46,7 @@ export default function Navbar() {
       <div className="bg-brand text-white text-[11px] md:text-xs py-2 px-4 flex justify-between items-center">
         <p className="hidden md:block">30% off all Shopify services until 31 December. <a href="#" className="underline font-semibold hover:text-white">Claim the offer.</a></p>
         <div className="flex items-center gap-4 ml-auto font-medium">
-          <span className="flex items-center gap-1.5"><Phone size={12} /> PK +92 21 3866 1018</span>
+          <span className="flex items-center gap-1.5"><Phone size={12} /> PK 923160217033</span>
           <span className="flex items-center gap-1.5"><Mail size={12} /> info@wixerp.com</span>
         </div>
       </div>
