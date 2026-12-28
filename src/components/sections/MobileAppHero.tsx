@@ -147,7 +147,7 @@ export default function MobileAppHero() {
             </p>
             <div className="space-y-3 text-sm text-slate-text">
               <p className="flex items-center gap-2"><Mail size={16} className="text-blue-brand"/> info@wixerp.com</p>
-              <p className="flex items-center gap-2"><Phone size={16} className="text-blue-brand"/> PK +923160217033</p>
+              <p className="flex items-center gap-2 whitespace-nowrap"><Phone size={16} className="text-blue-brand"/> +923160217033</p>
             </div>
           </div>
           

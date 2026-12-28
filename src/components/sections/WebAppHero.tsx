@@ -67,7 +67,7 @@ export default function WebAppHero() {
             <p className="text-slate-text leading-relaxed mb-8">Share what you have in mind. We’ll follow up to learn more, outline a possible timeline, and prepare a no-cost estimate.</p>
             <div className="space-y-3 text-sm text-slate-text">
               <a href="mailto:info@wixerp.com" className="flex items-center gap-2 hover:text-blue-brand"><Mail size={16} className="text-blue-brand"/> info@wixerp.com</a>
-              <a href="tel:+923160217033" className="flex items-center gap-2 hover:text-blue-brand"><Phone size={16} className="text-blue-brand"/> +92 316 021 7033</a>
+              <a href="tel:+923160217033" className="flex items-center gap-2 hover:text-blue-brand"><Phone size={16} className="text-blue-brand"/> +923160217033</a>
             </div>
           </div>
           <CaptchaForm

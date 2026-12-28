@@ -7,6 +7,11 @@ import {
 } from 'lucide-react';
 import { useState } from 'react';
 import CaptchaForm from '../components/forms/CaptchaForm';
+import teamCareer1 from '../assets/Teamcareer1.webp';
+import teamCareer2 from '../assets/Teamcareer2.webp';
+import teamCareer3 from '../assets/Teamcareer3.webp';
+import teamCareer4 from '../assets/Teamcareer4.webp';
+import teamCareer5 from '../assets/Teamcareer5.webp';
 
 export default function Careers() {
   const [activeTeam, setActiveTeam] = useState('All');
@@ -51,11 +56,11 @@ export default function Careers() {
             </Link>
           </div>
 
-          {/* Image Gallery (Placeholder) */}
+          {/* Team Photo Gallery */}
           <div className="flex justify-center gap-4 overflow-hidden">
-            {[1, 2, 3, 4, 5].map((i) => (
-              <div key={i} className={`w-32 h-40 md:w-48 md:h-56 rounded-2xl bg-slate-200 border border-line overflow-hidden ${i === 3 ? 'scale-110 shadow-lg z-10' : 'opacity-70 mt-4'}`}>
-                <div className="w-full h-full flex items-center justify-center text-[10px] text-slate-text">Team Photo {i}</div>
+            {[teamCareer1, teamCareer2, teamCareer3, teamCareer4, teamCareer5].map((image, i) => (
+              <div key={image} className={`w-32 h-40 md:w-48 md:h-56 rounded-2xl bg-slate-200 border border-line overflow-hidden ${i === 2 ? 'scale-110 shadow-lg z-10' : 'opacity-70 mt-4'}`}>
+                <img src={image} alt={`Wixerp team ${i + 1}`} className="w-full h-full object-cover" />
               </div>
             ))}
           </div>
@@ -271,7 +276,7 @@ export default function Careers() {
           <h2 className="text-3xl md:text-4xl font-semibold text-ink mb-10">Where our teams are based</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {[
-              { city: "Karachi (HQ)", address: "1st Floor, 61 T, Block 6, PECHS, Karachi", flag: "🇵🇰" },
+              { city: "Karachi (HQ)", address: "Karachi", flag: "🇵🇰" },
             ].map((office, i) => (
               <div key={i} className="bg-[#f8fafc] border border-line rounded-xl p-5 flex items-center gap-3">
                 <span className="text-2xl">{office.flag}</span>

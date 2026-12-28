@@ -1,4 +1,4 @@
-import { ArrowRight, ShoppingCart, Layers, Settings, Monitor, Wrench, Box, Briefcase } from 'lucide-react';
+import { ArrowRight, ShoppingCart, Settings, Monitor, Wrench, Box, Briefcase } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const cards = [
@@ -9,7 +9,6 @@ const cards = [
   { title: "Shopify Custom App Development", desc: "Private apps built for your store: automation, integrations, and admin tools.", icon: Settings },
   { title: "Shopify Store Maintenance", desc: "Monthly fixes, updates, and improvements to keep your store running smoothly.", icon: Wrench },
   { title: "Shopify Store Migration", desc: "Move to Shopify from WooCommerce, Magento, or any other platform — safely.", icon: ArrowRight },
-  { title: "Shopify Store Revamp", desc: "Redesign your Shopify store for a better look and, more importantly, more sales.", icon: Layers },
   { title: "Shopify Plus Development", desc: "Checkout extensions, Functions, Flow, B2B, and integrations for Plus stores.", icon: Briefcase },
 ];
 

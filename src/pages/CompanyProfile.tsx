@@ -7,6 +7,7 @@ import team3Image from '../assets/Team3.jpg';
 import team4Image from '../assets/Team4.png';
 import team5Image from '../assets/Team5.png';
 import team6Image from '../assets/Team6.png';
+import ceoImage from '../assets/Ceo2.jpg';
 import { 
   ArrowRight, Globe, Quote, Eye, Target, MessageSquare, 
   CheckCircle, Star, MapPin, Download, Code, 
@@ -85,7 +86,7 @@ export default function CompanyProfile() {
             <div className="absolute right-0 top-1/2 -translate-y-1/2 flex flex-col gap-3">
               <p className="text-[9px] text-white uppercase tracking-widest text-center mb-2">Our products</p>
               {[
-                { name: 'Textify', icon: MessageSquare, bg: 'bg-orange-500' },
+                { name: 'Wixerp Inbox', icon: MessageSquare, bg: 'bg-orange-500' },
                 { name: 'Cloud Call', icon: Globe, bg: 'bg-blue-500' },
                 { name: 'Whatomation', icon: MessageSquare, bg: 'bg-green-500' },
                 { name: 'Robo Calls', icon: Headphones, bg: 'bg-purple-500' },
@@ -288,9 +289,9 @@ export default function CompanyProfile() {
             <p className="text-[15px] text-slate-text max-w-sm">Tools for customer conversations, calling, sales leads, internet billing, and delivery operations.</p>
           </div>
 
-          {/* PRODUCT 1: TEXTIFY (Detailed Mockup) */}
+          {/* PRODUCT 1: WIXERP INBOX (Detailed Mockup) */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20">
-            {/* Left: Textify Dashboard Mockup */}
+            {/* Left: Wixerp Inbox Dashboard Mockup */}
             <div className="lg:col-span-7 bg-[#f8fafc] border border-line rounded-2xl p-4 shadow-lg overflow-hidden">
                <div className="bg-white rounded-xl border border-line overflow-hidden">
                   <div className="bg-[#f8fafc] border-b border-line px-3 py-2 flex items-center gap-2">
@@ -301,7 +302,7 @@ export default function CompanyProfile() {
                   </div>
                   <div className="flex h-[350px]">
                     <div className="w-1/4 bg-[#f8fafc] border-r border-line p-2 space-y-2 hidden sm:block">
-                       <div className="flex items-center gap-2 px-2 py-1 bg-white rounded border border-line"><div className="w-4 h-4 bg-orange-500 rounded-sm"></div><span className="text-[10px] font-bold">Textify</span></div>
+                       <div className="flex items-center gap-2 px-2 py-1 bg-white rounded border border-line"><div className="w-4 h-4 bg-orange-500 rounded-sm"></div><span className="text-[10px] font-bold">Wixerp Inbox</span></div>
                        {['Dashboard', 'Inbox', 'Tickets', 'Email', 'Calls', 'Templates', 'Leads', 'Campaigns', 'Flows', 'Contacts', 'Settings'].map((item, i) => (
                          <div key={i} className={`text-[10px] px-2 py-1.5 rounded flex items-center gap-2 ${item === 'Inbox' ? 'bg-blue-light text-blue-brand font-semibold' : 'text-slate-text'}`}>
                            <div className="w-2 h-2 rounded-full bg-current opacity-50"></div> {item}
@@ -340,13 +341,13 @@ export default function CompanyProfile() {
                </div>
             </div>
             
-            {/* Right: Textify Details */}
+            {/* Right: Wixerp Inbox Details */}
             <div className="lg:col-span-5">
                <div className="flex items-center gap-2 mb-4">
                  <div className="w-8 h-8 rounded bg-orange-100 flex items-center justify-center text-orange-500"><MessageSquare size={16} /></div>
                  <span className="text-[10px] font-bold text-orange-500 uppercase tracking-wider">WhatsApp Business API</span>
                </div>
-               <h3 className="text-4xl font-bold text-ink mb-3">Textify</h3>
+               <h3 className="text-4xl font-bold text-ink mb-3">Wixerp Inbox</h3>
                <p className="text-[16px] text-slate-text mb-6">Bring customer messages together in a single shared inbox.</p>
                <ul className="space-y-3 text-[14px] text-slate-text">
                  {['WhatsApp, Instagram, chat and email', 'AI agents that answer 24/7', 'Campaigns, flows and templates', 'Shopify orders in sync'].map((item, i) => (
@@ -447,7 +448,7 @@ export default function CompanyProfile() {
 
           <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { name: "Textify", desc: "Order updates on the official WhatsApp API", icon: MessageSquare },
+              { name: "Wixerp Inbox", desc: "Order updates on the official WhatsApp API", icon: MessageSquare },
               { name: "Cloud Call", desc: "Customer and orders on every call", icon: Globe },
               { name: "Wixerp Order Confirmation", desc: "Verify orders, cut fake COD", icon: CheckCircle },
               { name: "Wixerp Order Feedback", desc: "Feedback after every order", icon: MessageSquare },
@@ -569,7 +570,7 @@ export default function CompanyProfile() {
             
             <div className="bg-[#eaf6fc] rounded-2xl p-6 flex flex-col sm:flex-row gap-6 items-start border border-blue-brand/10">
                <div className="w-24 h-28 shrink-0 bg-white rounded-xl overflow-hidden border border-line">
-                  <div className="w-full h-full bg-slate-200 flex items-center justify-center text-[10px] text-slate-text">CEO Image</div>
+                  <img src={ceoImage} alt="Nehal Yasir" className="w-full h-full object-cover object-top" />
                </div>
                <div>
                   <Quote size={20} className="text-blue-brand/40 mb-2" />
@@ -618,7 +619,7 @@ export default function CompanyProfile() {
                  <div className="w-12 h-12 rounded-xl bg-blue-light flex items-center justify-center"><Phone size={24} className="text-blue-brand" /></div>
                  <div>
                    <p className="text-[11px] font-bold text-slate-text uppercase tracking-wider mb-1">Phone</p>
-                   <a href="tel:+923160217033" className="text-xl font-bold hover:text-blue-brand">+92 316 021 7033</a>
+                   <a href="tel:+923160217033" className="text-xl font-bold whitespace-nowrap hover:text-blue-brand">+923160217033</a>
                  </div>
                </div>
              </div>

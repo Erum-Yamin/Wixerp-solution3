@@ -28,7 +28,7 @@ const steps = [
   { num: "04", title: "Release and refine", desc: "We test and publish your app, show your team how to use it, and continue improving it." },
 ];
 
-const tools = ["Flutter", "React Native", "Firebase", "Laravel", "Node.js"];
+const tools = ["Flutter", "React Native", "Firebase", "Laravel", "Node.js", "Kotlin", "Swift", "TypeScript", "REST APIs"];
 
 const faqs = [
   { q: "Should I choose native or cross-platform development?", a: "For many business apps, Flutter or React Native is a practical way to support both platforms. We can use native development when a feature calls for it." },

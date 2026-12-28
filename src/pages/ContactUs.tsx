@@ -42,7 +42,7 @@ export default function ContactUs() {
                 <div className="w-10 h-10 rounded-full bg-[#e6f0fa] flex items-center justify-center text-green-500 shrink-0"><Phone size={16} /></div>
                 <div>
                   <p className="text-[11px] text-slate-text">Message us on WhatsApp</p>
-                  <p className="text-[13px] font-bold text-ink">+92 316 021 7033</p>
+                  <p className="text-[13px] font-bold text-ink whitespace-nowrap">+923160217033</p>
                 </div>
               </div>
             </div>
@@ -59,7 +59,7 @@ export default function ContactUs() {
               
               <div className="grid grid-cols-1 gap-4">
                 {[
-                  { country: "Karachi (Head Office)", address: "1st Floor, 61 T, Block 6, PECHS, Karachi" },
+                  { country: "Karachi (Head Office)", address: "Karachi" },
                 ].map((loc, i) => (
                   <div key={i} className="bg-[#f8fafc] rounded-xl p-3 border border-line">
                     <p className="text-[12px] font-bold text-ink mb-1">{loc.country}</p>

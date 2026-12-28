@@ -567,7 +567,7 @@ export default function Home() {
                 <Mail size={16} /> info@wixerp.com
               </a>
               <a href="tel:+923160217033" className="bg-white/20 backdrop-blur-sm border border-white/30 text-white px-6 py-3 rounded-full font-semibold flex items-center justify-center gap-2 hover:bg-white/30 transition-colors">
-                <Phone size={16} /> +92 316 021 7033
+                <Phone size={16} /> +923160217033
               </a>
             </div>
           </div>

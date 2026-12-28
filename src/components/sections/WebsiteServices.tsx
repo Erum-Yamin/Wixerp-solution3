@@ -4,7 +4,6 @@ const services = [
   { num: "03", title: "Landing pages", desc: "Focused pages for ads and campaigns, built to convert and easy to test." },
   { num: "04", title: "Website redesign", desc: "A modern rebuild of your current site, with your URLs and search rankings protected." },
   { num: "05", title: "Multi-language sites", desc: "Sites in more than one language, with correct SEO setup for each market." },
-  { num: "06", title: "Care plans", desc: "Hosting, backups, security updates, and content changes every month." },
 ];
 
 export default function WebsiteServices() {

@@ -25,7 +25,7 @@ const steps = [
   { num: "04", title: "Go live with support", desc: "We test the setup, help your team get started, and stay available for future improvements." },
 ];
 
-const tools = ["Laravel", "PostgreSQL", "REST APIs"];
+const tools = ["Laravel", "PostgreSQL", "REST APIs", "React", "Node.js", "MySQL", ".NET", "PHP", "Vue.js", "Docker", "Redis"];
 
 const faqs = [
   { q: "Should we adapt an existing ERP or build our own?", a: "If an established platform already meets most of your needs, we can extend and connect it. When it falls short, a tailored system may be a better long-term fit." },
@@ -191,8 +191,7 @@ export default function ERPSolutions() {
               <p className="text-slate-text leading-relaxed mb-8">Tell us what your business needs. We’ll follow up to learn more, discuss the next steps, and put together a free estimate.</p>
               <div className="space-y-3 text-sm text-slate-text">
                 <p className="flex items-center gap-2"><Mail size={16} className="text-blue-brand"/> info@wixerp.com</p>
-                <p className="flex items-center gap-2"><Phone size={16} className="text-blue-brand"/> PK +923160217033
- </p>
+                <p className="flex items-center gap-2 whitespace-nowrap"><Phone size={16} className="text-blue-brand"/> +923160217033</p>
               </div>
             </div>
             <CaptchaForm

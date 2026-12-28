@@ -28,7 +28,7 @@ const steps = [
   { num: "04", title: "Go live and improve", desc: "After testing, we launch the app, guide your team, and help make it better over time." },
 ];
 
-const tools = ["React", "Next.js", "Laravel", "Node.js", "PostgreSQL", "MySQL"];
+const tools = ["React", "React.js", "Next.js", "Laravel", "Node.js", "PostgreSQL", "MySQL", ".NET", "Tailwind CSS", "PHP", "TypeScript", "MongoDB"];
 const faqs = [
   { q: "Could we begin with a small first version?", a: "Absolutely. We can focus on the essential features, put your idea in front of users, and plan what comes next using their feedback." },
   { q: "How will I know how the work is progressing?", a: "You’ll see regular demos as we complete short development stages, receive a weekly progress note, and can contact us whenever needed." },

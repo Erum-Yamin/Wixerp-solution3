@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { ArrowRight, User, Layers, Globe, Quote, Eye, Target, MessageSquare, Wrench, FileText, Heart, ArrowUpRight, Star } from 'lucide-react';
-import ceoImage from '../assets/CEO.jpg';
+import ceoImage from '../assets/Ceo2.jpg';
 import mapImage from '../assets/Map.jpg';
 
 export default function AboutUs() {
@@ -131,7 +131,7 @@ export default function AboutUs() {
               </p>
               <div className="flex items-center justify-between border-t border-line pt-4">
                 <div>
-                  <p className="text-[15px] font-bold text-ink">Muhammad Nehal Yasir</p>
+                  <p className="text-[15px] font-bold text-ink">Nehal Yasir</p>
                   <p className="text-[13px] text-slate-text">Chief Executive Officer, wixerp Technologies</p>
                 </div>
                 <div className="w-8 h-8 rounded bg-[#0a66c2] flex items-center justify-center text-white cursor-pointer hover:bg-blue-700"><span className="text-[12px] font-bold">in</span></div>
@@ -273,9 +273,12 @@ export default function AboutUs() {
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-4 shrink-0">
-            <button className="bg-white text-blue-brand px-6 py-3 rounded-full font-semibold flex items-center justify-center gap-2 hover:bg-gray-50 transition-colors">
+            <Link
+              to="/contact-us"
+              className="bg-white text-blue-brand px-6 py-3 rounded-full font-semibold flex items-center justify-center gap-2 hover:bg-gray-50 transition-colors"
+            >
               Get a free consultation <ArrowRight size={18} />
-            </button>
+            </Link>
             <button className="bg-transparent border border-white/50 text-white px-6 py-3 rounded-full font-semibold flex items-center justify-center gap-2 hover:bg-white/10 transition-colors">
               info@wixerp.com
             </button>

@@ -14,7 +14,7 @@ const steps = [
   { num: "04", title: "Launch & grow", desc: "Testing, launch, training for your team, then support and improvements every month." },
 ];
 
-const tools = ["WordPress", "Astro", "Next.js", "React", "Tailwind CSS", "Headless CMS"];
+const tools = ["WordPress", "Next.js", "React", "React.js", ".NET", "MySQL", "Laravel", "Node.js", "Tailwind CSS", "PHP", "JavaScript", "TypeScript", "Vue.js", "MongoDB"];
 
 export default function WebsiteProcess() {
   return (

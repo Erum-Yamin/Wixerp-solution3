@@ -16,7 +16,6 @@ const shopifyServices = [
   { title: "Shopify Custom App Development", desc: "Private apps built just for your store — automation, integrations, and admin tools.", icon: Settings },
   { title: "Shopify Store Maintenance", desc: "Monthly fixes, updates, and improvements to keep your Shopify store running smoothly.", icon: Wrench },
   { title: "Shopify Store Migration", desc: "Move to Shopify from WooCommerce, Magento, or any other platform — safely and without losing data.", icon: ArrowRight },
-  { title: "Shopify Store Revamp", desc: "Redesign your Shopify store for a better look and, more importantly, more sales.", icon: Layers },
 ];
 
 const growServices = [

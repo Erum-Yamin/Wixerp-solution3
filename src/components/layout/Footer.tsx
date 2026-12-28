@@ -30,13 +30,15 @@ export default function Footer() {
             <div className="text-sm text-slate-text space-y-1">
               <p><a href="tel:+923160217033" className="hover:text-brand">+923160217033</a></p>
             </div>
-            <div className="flex items-center gap-3 my-4" role="group" aria-label="Social media">
+            <div className="flex items-center gap-4 my-4" role="group" aria-label="Social media">
               {socialIcons.map((icon) => (
                 <img
                   key={icon.name}
                   src={icon.image}
                   alt={icon.name}
-                  className="w-8 h-8 object-contain transition-transform hover:scale-110"
+                  width="32"
+                  height="32"
+                  className="w-[32px] h-[32px] object-contain transition-transform hover:scale-110"
                 />
               ))}
             </div>
